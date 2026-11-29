@@ -98,7 +98,7 @@
     },
     {
      "label": "TARGETS (Nov 29, Lower)",
-     "text": "After Week 5 Day 3 Lower (Nov 29, felt EASY), every set at the top: Week 6 Lower squat 75 (45 lb bar + 10 + 5/side), RDL 65 (30 lb bar + 10 + 5 + 2.5/side), leg extensions 30, calf raises stay 55 (logged 55x20 x2, above the 52.5 Bowflex top - ask how it was loaded; progress by pauses), plank 3x55 sec. Later Lower weeks one step at a time; Week 8 deload and Week 12 light at the proven 70/60/27.5/55."
+     "text": "After Week 5 Day 3 Lower (Nov 29, felt EASY), every set at the top: Week 6 Lower squat 75 (45 lb bar + 10 + 5/side), RDL 65 (30 lb bar + 10 + 5 + 2.5/side), leg extensions 30, calf raises 55 BARBELL in the rack (logged 55x20 x2; Justin confirmed barbell; 45 lb Olympic bar + 5/side assumed), plank 3x55 sec. Later Lower weeks one step at a time; Week 8 deload and Week 12 light at the proven 70/60/27.5/55. Barbell calf raises (Nov 29 update): W6 55, W7 60, W8 deload 55, W9 65, W10 65, W11 70, W12 light 55 - +5 lb (2.5/side) only when 2x20 is clean."
     },
     {
      "label": "TARGETS (Nov 25, Lower)",
@@ -334,7 +334,7 @@
   {
    "name": "Calf raises",
    "day": "Lower",
-   "how": "Stand with the balls of your feet on the edge of a step or a 45 lb plate. Rise up onto your toes, pause, then lower your heels slowly a little below the step. Hold one dumbbell (Bowflex set to 30 lb) at your side and use the other hand for balance; add 2.5-5 lb once 2x20 is clean."
+   "how": "Stand with the balls of your feet on the edge of a step or a 45 lb plate. Rise up onto your toes, pause, then lower your heels slowly a little below the step. Weeks 1-5: hold one dumbbell (Bowflex) at your side and use the other hand for balance. From Week 6: barbell calf raise in the rack with safeties set and a grown-up watching - bar across your upper back like a squat; add 5 lb (2.5/side) once 2x20 is clean."
   },
   {
    "name": "Plank",
@@ -1368,7 +1368,7 @@
        "sets": 2,
        "reps": "15-20",
        "target": "52.5 lb",
-       "cue": "DONE Nov 29: 55x20, 55x20 - above the 52.5 target and above the 52.5 Bowflex top (how was 55 loaded? Ask Colin). KEEP: 55 lb 2x15-20; progress by pauses, not weight.",
+       "cue": "DONE Nov 29: 55x20, 55x20 - barbell calf raise (Justin confirmed), above the 52.5 target, same weight both sets, both at the top. Proven: 55 (barbell). Week 6: barbell 55 (45 lb bar + 5/side) 2x15-20, then +5 lb (2.5/side) when 2x20 is clean.",
        "guide": 5,
        "weight": 52.5
       },
@@ -1505,11 +1505,11 @@
        "weight": 30
       },
       {
-       "name": "Calf raises",
+       "name": "Calf raises (barbell, in rack)",
        "sets": 2,
        "reps": "15-20",
        "target": "55 lb",
-       "cue": "55 lb - above the 52.5 Bowflex top, so load it the same way you did on Nov 29 (Dad to confirm how). Held at one side, other hand on the rack. Balls of feet on a step or 45 lb plate, pause at the top, lower slowly. Progress by reps and pauses, not more weight, until Dad says how to add more. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Nov 29: 55x20 x2 -> stay at 55.",
+       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 5/side. Nov 29: 55x20 x2 (barbell) -> barbell 55 in the rack; 2x20 -> 60.",
        "guide": 5,
        "weight": 55
       },
@@ -1646,13 +1646,13 @@
        "weight": 32.5
       },
       {
-       "name": "Calf raises",
+       "name": "Calf raises (barbell, in rack)",
        "sets": 2,
-       "reps": "15-20 (2-sec pause at top)",
-       "target": "55 lb",
-       "cue": "55 lb - above the 52.5 Bowflex top, so load it the same way you did on Nov 29 (Dad to confirm how). Held at one side, other hand on the rack. Balls of feet on a step or 45 lb plate, pause at the top, lower slowly. Progress by reps and pauses, not more weight, until Dad says how to add more. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "reps": "15-20",
+       "target": "60 lb",
+       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 5 + 2.5/side.",
        "guide": 5,
-       "weight": 55
+       "weight": 60
       },
       {
        "name": "Plank",
@@ -1778,13 +1778,13 @@
        "weight": 32.5
       },
       {
-       "name": "Calf raises",
+       "name": "Calf raises (barbell, in rack)",
        "sets": 2,
-       "reps": "15-20 (2-sec pause at top)",
-       "target": "55 lb",
-       "cue": "55 lb - above the 52.5 Bowflex top, so load it the same way you did on Nov 29 (Dad to confirm how). Held at one side, other hand on the rack. Balls of feet on a step or 45 lb plate, pause at the top, lower slowly. Progress by reps and pauses, not more weight, until Dad says how to add more. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "reps": "15-20",
+       "target": "60 lb",
+       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 5 + 2.5/side.",
        "guide": 5,
-       "weight": 55
+       "weight": 60
       },
       {
        "name": "Plank",
@@ -1919,11 +1919,11 @@
        "weight": 27.5
       },
       {
-       "name": "Calf raises",
+       "name": "Calf raises (barbell, in rack)",
        "sets": 2,
        "reps": "12",
        "target": "55 lb",
-       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. 55 lb - above the 52.5 Bowflex top, so load it the same way you did on Nov 29 (Dad to confirm how). Held at one side, other hand on the rack. Balls of feet on a step or 45 lb plate, pause at the top, lower slowly. Progress by reps and pauses, not more weight, until Dad says how to add more.",
+       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Load: 45 lb Olympic bar + 5/side.",
        "guide": 5,
        "weight": 55
       },
@@ -2060,13 +2060,13 @@
        "weight": 32.5
       },
       {
-       "name": "Calf raises",
+       "name": "Calf raises (barbell, in rack)",
        "sets": 2,
-       "reps": "15-20 (2-sec pause at top)",
-       "target": "55 lb",
-       "cue": "55 lb - above the 52.5 Bowflex top, so load it the same way you did on Nov 29 (Dad to confirm how). Held at one side, other hand on the rack. Balls of feet on a step or 45 lb plate, pause at the top, lower slowly. Progress by reps and pauses, not more weight, until Dad says how to add more. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "reps": "15-20",
+       "target": "65 lb",
+       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10/side.",
        "guide": 5,
-       "weight": 55
+       "weight": 65
       },
       {
        "name": "Plank",
@@ -2192,13 +2192,13 @@
        "weight": 32.5
       },
       {
-       "name": "Calf raises",
+       "name": "Calf raises (barbell, in rack)",
        "sets": 2,
-       "reps": "15-20 (2-sec pause at top)",
-       "target": "55 lb",
-       "cue": "55 lb - above the 52.5 Bowflex top, so load it the same way you did on Nov 29 (Dad to confirm how). Held at one side, other hand on the rack. Balls of feet on a step or 45 lb plate, pause at the top, lower slowly. Progress by reps and pauses, not more weight, until Dad says how to add more. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "reps": "15-20",
+       "target": "65 lb",
+       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10/side.",
        "guide": 5,
-       "weight": 55
+       "weight": 65
       },
       {
        "name": "Plank",
@@ -2333,13 +2333,13 @@
        "weight": 35
       },
       {
-       "name": "Calf raises",
+       "name": "Calf raises (barbell, in rack)",
        "sets": 2,
-       "reps": "15-20 (2-sec pause at top)",
-       "target": "55 lb",
-       "cue": "55 lb - above the 52.5 Bowflex top, so load it the same way you did on Nov 29 (Dad to confirm how). Held at one side, other hand on the rack. Balls of feet on a step or 45 lb plate, pause at the top, lower slowly. Progress by reps and pauses, not more weight, until Dad says how to add more. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "reps": "15-20",
+       "target": "65 lb",
+       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10/side.",
        "guide": 5,
-       "weight": 55
+       "weight": 65
       },
       {
        "name": "Plank",
@@ -2474,13 +2474,13 @@
        "weight": 35
       },
       {
-       "name": "Calf raises",
+       "name": "Calf raises (barbell, in rack)",
        "sets": 2,
-       "reps": "15-20 (2-sec pause at top)",
-       "target": "55 lb",
-       "cue": "55 lb - above the 52.5 Bowflex top, so load it the same way you did on Nov 29 (Dad to confirm how). Held at one side, other hand on the rack. Balls of feet on a step or 45 lb plate, pause at the top, lower slowly. Progress by reps and pauses, not more weight, until Dad says how to add more. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "reps": "15-20",
+       "target": "70 lb",
+       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10 + 2.5/side.",
        "guide": 5,
-       "weight": 55
+       "weight": 70
       },
       {
        "name": "Plank",
@@ -2606,13 +2606,13 @@
        "weight": 35
       },
       {
-       "name": "Calf raises",
+       "name": "Calf raises (barbell, in rack)",
        "sets": 2,
-       "reps": "15-20 (2-sec pause at top)",
-       "target": "55 lb",
-       "cue": "55 lb - above the 52.5 Bowflex top, so load it the same way you did on Nov 29 (Dad to confirm how). Held at one side, other hand on the rack. Balls of feet on a step or 45 lb plate, pause at the top, lower slowly. Progress by reps and pauses, not more weight, until Dad says how to add more. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "reps": "15-20",
+       "target": "70 lb",
+       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10 + 2.5/side.",
        "guide": 5,
-       "weight": 55
+       "weight": 70
       },
       {
        "name": "Plank",
@@ -2747,11 +2747,11 @@
        "weight": 27.5
       },
       {
-       "name": "Calf raises",
+       "name": "Calf raises (barbell, in rack)",
        "sets": 2,
        "reps": "12",
        "target": "55 lb",
-       "cue": "LIGHT week - no max testing. 55 lb - above the 52.5 Bowflex top, so load it the same way you did on Nov 29 (Dad to confirm how). Held at one side, other hand on the rack. Balls of feet on a step or 45 lb plate, pause at the top, lower slowly. Progress by reps and pauses, not more weight, until Dad says how to add more.",
+       "cue": "LIGHT week - no max testing. BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Load: 45 lb Olympic bar + 5/side.",
        "guide": 5,
        "weight": 55
       },
