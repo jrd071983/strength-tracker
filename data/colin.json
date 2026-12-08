@@ -1704,11 +1704,11 @@
        "weight": 30
       },
       {
-       "name": "Landmine press (45 lb Olympic bar in landmine)",
+       "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
-       "reps": "8/arm",
-       "target": "Bar only, ONE arm (no plates)",
-       "cue": "ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 2/8: two hands at 50 again - bar only, ONE arm, no plates.",
+       "reps": "10-12",
+       "target": "Bar only, two hands (no plates)",
+       "cue": "TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 2/8: two hands at 50 - Justin, Dec 8: two hands until he's strong enough. 45 lb bar only, two hands, no plates, 2x10-12.",
        "guide": 10
       },
       {
@@ -1728,7 +1728,7 @@
        "guide": 12
       },
       {
-       "name": "Triceps pushdowns (lat pulldown cable, light)",
+       "name": "Triceps pushdowns (rope, lat pulldown cable)",
        "sets": 2,
        "reps": "12-15",
        "target": "12.5 lb",
@@ -1845,11 +1845,11 @@
        "weight": 30
       },
       {
-       "name": "Landmine press (45 lb Olympic bar in landmine)",
+       "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
-       "reps": "6/arm",
-       "target": "Bar only, one arm",
-       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady.",
+       "reps": "10-12",
+       "target": "Bar only, two hands (no plates) - deload, easy",
+       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough.",
        "guide": 10
       },
       {
@@ -1869,7 +1869,7 @@
        "guide": 12
       },
       {
-       "name": "Triceps pushdowns (lat pulldown cable, light)",
+       "name": "Triceps pushdowns (rope, lat pulldown cable)",
        "sets": 2,
        "reps": "10",
        "target": "10 lb",
@@ -1977,11 +1977,11 @@
        "weight": 30
       },
       {
-       "name": "Landmine press (45 lb Olympic bar in landmine)",
+       "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
-       "reps": "6/arm",
-       "target": "Bar only, one arm",
-       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady.",
+       "reps": "10-12",
+       "target": "Bar only, two hands (no plates) - deload, easy",
+       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough.",
        "guide": 10
       },
       {
@@ -2001,7 +2001,7 @@
        "guide": 12
       },
       {
-       "name": "Triceps pushdowns (lat pulldown cable, light)",
+       "name": "Triceps pushdowns (rope, lat pulldown cable)",
        "sets": 2,
        "reps": "10",
        "target": "10 lb",
@@ -2118,11 +2118,11 @@
        "weight": 32.5
       },
       {
-       "name": "Landmine press (45 lb Olympic bar in landmine)",
+       "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
-       "reps": "8/arm",
-       "target": "Bar only, ONE arm (no plates)",
-       "cue": "ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "reps": "10-12",
+       "target": "Bar only, two hands (no plates)",
+       "cue": "TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
        "guide": 10
       },
       {
@@ -2142,7 +2142,7 @@
        "guide": 12
       },
       {
-       "name": "Triceps pushdowns (lat pulldown cable, light)",
+       "name": "Triceps pushdowns (rope, lat pulldown cable)",
        "sets": 2,
        "reps": "12-15",
        "target": "12.5 lb",
@@ -2259,11 +2259,11 @@
        "weight": 35
       },
       {
-       "name": "Landmine press (45 lb Olympic bar in landmine)",
+       "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
-       "reps": "8/arm",
-       "target": "Bar only, ONE arm (no plates)",
-       "cue": "ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "reps": "10-12",
+       "target": "Bar only, two hands (no plates)",
+       "cue": "TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
        "guide": 10
       },
       {
@@ -2283,7 +2283,7 @@
        "guide": 12
       },
       {
-       "name": "Triceps pushdowns (lat pulldown cable, light)",
+       "name": "Triceps pushdowns (rope, lat pulldown cable)",
        "sets": 2,
        "reps": "12-15",
        "target": "12.5 lb",
@@ -2391,11 +2391,11 @@
        "weight": 35
       },
       {
-       "name": "Landmine press (45 lb Olympic bar in landmine)",
+       "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
-       "reps": "8/arm",
-       "target": "Bar only, ONE arm (no plates)",
-       "cue": "ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "reps": "10-12",
+       "target": "Bar only, two hands (no plates)",
+       "cue": "TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
        "guide": 10
       },
       {
@@ -2415,7 +2415,7 @@
        "guide": 12
       },
       {
-       "name": "Triceps pushdowns (lat pulldown cable, light)",
+       "name": "Triceps pushdowns (rope, lat pulldown cable)",
        "sets": 2,
        "reps": "12-15",
        "target": "12.5 lb",
@@ -2532,11 +2532,11 @@
        "weight": 35
       },
       {
-       "name": "Landmine press (45 lb Olympic bar in landmine)",
+       "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
-       "reps": "8/arm",
-       "target": "Bar only, ONE arm (no plates)",
-       "cue": "ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "reps": "10-12",
+       "target": "Bar only, two hands (no plates)",
+       "cue": "TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
        "guide": 10
       },
       {
@@ -2556,7 +2556,7 @@
        "guide": 12
       },
       {
-       "name": "Triceps pushdowns (lat pulldown cable, light)",
+       "name": "Triceps pushdowns (rope, lat pulldown cable)",
        "sets": 2,
        "reps": "12-15",
        "target": "15 lb",
@@ -2673,11 +2673,11 @@
        "weight": 30
       },
       {
-       "name": "Landmine press (45 lb Olympic bar in landmine)",
+       "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
-       "reps": "6/arm",
-       "target": "Bar only, one arm (light)",
-       "cue": "LIGHT week - no max testing. ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady.",
+       "reps": "10-12",
+       "target": "Bar only, two hands (no plates) - light",
+       "cue": "LIGHT week - no max testing. TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough.",
        "guide": 10
       },
       {
@@ -2697,7 +2697,7 @@
        "guide": 12
       },
       {
-       "name": "Triceps pushdowns (lat pulldown cable, light)",
+       "name": "Triceps pushdowns (rope, lat pulldown cable)",
        "sets": 2,
        "reps": "10",
        "target": "10 lb",
@@ -2805,11 +2805,11 @@
        "weight": 30
       },
       {
-       "name": "Landmine press (45 lb Olympic bar in landmine)",
+       "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
-       "reps": "6/arm",
-       "target": "Bar only, one arm (light)",
-       "cue": "LIGHT week - no max testing. ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady.",
+       "reps": "10-12",
+       "target": "Bar only, two hands (no plates) - light",
+       "cue": "LIGHT week - no max testing. TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough.",
        "guide": 10
       },
       {
@@ -2829,7 +2829,7 @@
        "guide": 12
       },
       {
-       "name": "Triceps pushdowns (lat pulldown cable, light)",
+       "name": "Triceps pushdowns (rope, lat pulldown cable)",
        "sets": 2,
        "reps": "10",
        "target": "10 lb",
