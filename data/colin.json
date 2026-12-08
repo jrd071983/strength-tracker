@@ -97,6 +97,10 @@
      "text": "After Week 4 Day 3 Upper (Nov 22, felt OK), one smallest step each for Week 5 Upper: bench 50 (30 lb bar + 10/side) 3x6-8, row 30, pulldown 32.5, curls 12.5 each (he used 10, not 15 - one step past the proven 10), push-ups goal 2x24. Kept: landmine bar only, ONE arm, no plates; pushdowns 10 (set 2 logged as 127 - typo); dead bug 2x8-10/side. Weeks 6-12 Upper one step at a time; Week 8 deload and Week 12 light never below proven weights."
     },
     {
+     "label": "TARGETS (Dec 8, Weeks 6 reviews)",
+     "text": "After Week 6 Day 1 Upper (Dec 2), Day 2 Lower (Dec 5) and Day 3 Upper (Dec 8), all felt OK. Week 7 Lower: squat 80 (45 lb bar + 10 + 5 + 2.5/side), RDL 70 (30 lb bar + 10 + 10/side), leg extensions HOLD 30 (10, 10 was below 12-15; drop to 27.5 if below 12 again), barbell calf raises 60 (45 lb bar + 5 + 2.5/side), plank 3x60 sec. Week 7 Upper: bench 55 (30 lb bar + 10 + 2.5/side) 3x6-8, row 35 (25 + 10), pulldown HOLD 30 3x10-12, landmine bar only one arm no plates (still waiting on Justin), push-ups goal 2x24, curls 15 each, pushdowns 12.5, dead bug slow. Week 8 deload: squat 75, RDL 65, leg ext 27.5, calf 55, plank 2x55; Week 12 light: squat 75, RDL 65. Weeks 9-11 landmine stays bar only; Week 10 leg ext 32.5."
+    },
+    {
      "label": "TARGETS (Nov 29, Lower)",
      "text": "After Week 5 Day 3 Lower (Nov 29, felt EASY), every set at the top: Week 6 Lower squat 75 (45 lb bar + 10 + 5/side), RDL 65 (30 lb bar + 10 + 5 + 2.5/side), leg extensions 30, calf raises 55 BARBELL in the rack (logged 55x20 x2; Justin confirmed barbell; 45 lb Olympic bar + 5/side assumed), plank 3x55 sec. Later Lower weeks one step at a time; Week 8 deload and Week 12 light at the proven 70/60/27.5/55. Barbell calf raises (Nov 29 update): W6 55, W7 60, W8 deload 55, W9 65, W10 65, W11 70, W12 light 55 - +5 lb (2.5/side) only when 2x20 is clean."
     },
@@ -1404,7 +1408,7 @@
        "sets": 3,
        "reps": "6-8",
        "target": "50 lb",
-       "cue": "Spotter + safeties. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 30 lb bar + 10/side. Nov 27: 45x8 x3 (stayed at 45) -> try 50; back to 45 if set 1 is too heavy.",
+       "cue": "DONE Dec 2: 50x8, 50x8, 50x6 - felt OK. Set 3 below the top (6 of 6-8). KEEP 50 lb (30 lb bar + 10/side) 3x6-8. Spotter.",
        "guide": 7,
        "weight": 50
       },
@@ -1413,7 +1417,7 @@
        "sets": 3,
        "reps": "10",
        "target": "32.5 lb",
-       "cue": "Tall chest, pull handle to belly, squeeze shoulder blades, 2 sec return. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 5 + 2.5. Nov 27: 30x10 x3 -> 32.5.",
+       "cue": "DONE Dec 2: 32.5x10, 32.5x10, 32.5x10 - all 3 sets at the top. RAISE one step: 35 lb (25 + 10) 3x10 (next change is Week 7).",
        "guide": 8,
        "weight": 32.5
       },
@@ -1422,7 +1426,7 @@
        "sets": 3,
        "reps": "10-12",
        "target": "30 lb",
-       "cue": "Pull bar to upper chest, elbows down, no leaning back or yanking. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 5. Nov 27: 32.5x6, 30x10, 30x10 -> 30 for all sets; 3x12 at 30 -> 32.5.",
+       "cue": "DONE Dec 2: 30x10, 30x10, 30x10 - in range, below the top (12). KEEP 30 lb (25 + 5) 3x10-12.",
        "guide": 9,
        "weight": 30
       },
@@ -1431,7 +1435,7 @@
        "sets": 2,
        "reps": "8/arm",
        "target": "Bar only, one arm; + 2.5 only if 2x8/arm is steady",
-       "cue": "ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Nov 27: two hands at 50 again - bar only, ONE arm, no plates.",
+       "cue": "DONE Dec 2: 50x12, 50x12 with two hands (target: bar only, ONE arm, no plates). KEEP: bar only, one arm - waiting on Justin about two hands.",
        "guide": 10
       },
       {
@@ -1439,7 +1443,7 @@
        "sets": 2,
        "reps": "AMRAP clean",
        "target": "Floor, goal 2x24",
-       "cue": "Body straight like a plank, chest to floor. Stop the set when a rep isn't clean. Nov 27: 24, 20 -> goal 2x24.",
+       "cue": "DONE Dec 2: 24, 20 - set 1 hit the 24 goal. KEEP: floor, goal 2x24.",
        "guide": 11
       },
       {
@@ -1447,7 +1451,7 @@
        "sets": 2,
        "reps": "10-12",
        "target": "12.5 each",
-       "cue": "Both dials same number, set in the tray. Elbows pinned, no swinging. 2x12 clean -> +2.5 lb each. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Nov 27: 12.5x10 x2 -> stay at 12.5 until both sets hit 12.",
+       "cue": "DONE Dec 2: 12.5x10, 12.5x10 - in range, below 12. KEEP 12.5 lb each 2x10-12.",
        "guide": 12
       },
       {
@@ -1455,7 +1459,7 @@
        "sets": 2,
        "reps": "12-15",
        "target": "10 lb",
-       "cue": "Elbows pinned to sides, push down until arms straight, slow return. 2x15 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: one 10. Nov 27: 10x12 x2 -> stay at 10 until both sets hit 15.",
+       "cue": "DONE Dec 2: 10x12, 10x12 (rope) - bottom of 12-15. KEEP 10 lb (one 10) 2x12-15. Same attachment (rope) every time.",
        "guide": 9,
        "weight": 10
       },
@@ -1464,7 +1468,7 @@
        "sets": 2,
        "reps": "8-10/side",
        "target": "Bodyweight",
-       "cue": "Low back pressed into floor; slowly reach opposite arm and leg out (3-sec reach, 1-sec pause), return, switch sides. Nov 27: 10, 10 - slow.",
+       "cue": "DONE Dec 2: 10, 10 per side. KEEP: 2x8-10/side, slow (3-sec reach, 1-sec pause).",
        "guide": 14
       }
      ],
@@ -1482,7 +1486,7 @@
        "sets": 3,
        "reps": "8-10",
        "target": "75 lb",
-       "cue": "Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10 + 5/side. Nov 29: 70x10 x3 -> 75.",
+       "cue": "DONE Dec 5: 75x10, 75x10, 75x10 - felt OK, every set at the top, same weight. RAISE one step: 80 lb (45 lb bar + 10 + 5 + 2.5/side) 3x8-10 in Week 7. Safeties set + spotter.",
        "guide": 2,
        "weight": 75
       },
@@ -1491,7 +1495,7 @@
        "sets": 3,
        "reps": "8-10",
        "target": "65 lb",
-       "cue": "Flat back, push hips back, bar to just below knees, slow and controlled. All sets at the top with a flat back -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 30 lb bar + 10 + 5 + 2.5/side. Nov 29: 60x10 x3 -> 65.",
+       "cue": "DONE Dec 5: 65x10, 65x10, 65x10 - every set at the top. RAISE one step: 70 lb (30 lb bar + 10 + 10/side) 3x8-10.",
        "guide": 3,
        "weight": 65
       },
@@ -1500,7 +1504,7 @@
        "sets": 2,
        "reps": "12-15",
        "target": "30 lb",
-       "cue": "Slow and controlled (2 sec up, 1 sec squeeze, 3 sec down), no kicking. 2x15 easy -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Nov 29: 27.5x15 x2 -> 30.",
+       "cue": "DONE Dec 5: 30x10, 30x10 - both sets BELOW the 12-15 range (first time at 30; 27.5x15 x2 was the proven weight). KEEP 30 lb 2x12-15, same weight both sets. If it is below 12 again, drop back to 27.5.",
        "guide": 4,
        "weight": 30
       },
@@ -1509,7 +1513,7 @@
        "sets": 2,
        "reps": "15-20",
        "target": "55 lb",
-       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 5/side. Nov 29: 55x20 x2 (barbell) -> barbell 55 in the rack; 2x20 -> 60.",
+       "cue": "DONE Dec 5: 55x20, 55x20 - barbell, both sets at the top. RAISE one step: 60 lb (45 lb bar + 5 + 2.5/side) 2x15-20, in the rack with safeties and a grown-up watching.",
        "guide": 5,
        "weight": 55
       },
@@ -1518,7 +1522,7 @@
        "sets": 3,
        "reps": "55 sec",
        "target": "Bodyweight",
-       "cue": "Straight line head to heels, squeeze glutes and abs. Stop if hips sag. Nov 29: 50, 50, 50 sec -> 55 sec holds.",
+       "cue": "DONE Dec 5: 55, 55, 55 sec - every hold at 55. RAISE: 3x60 sec.",
        "guide": 6
       }
      ],
@@ -1536,7 +1540,7 @@
        "sets": 3,
        "reps": "6-8",
        "target": "50 lb",
-       "cue": "Spotter + safeties. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 30 lb bar + 10/side. Nov 27: 45x8 x3 (stayed at 45) -> try 50; back to 45 if set 1 is too heavy.",
+       "cue": "DONE Dec 8: 50x8, 50x8, 50x9 - felt OK, every set at 8 or more, the top of 6-8, same weight. RAISE one step: 55 lb (30 lb bar + 10 + 2.5/side) 3x6-8 in Week 7. Spotter + safeties.",
        "guide": 7,
        "weight": 50
       },
@@ -1545,7 +1549,7 @@
        "sets": 3,
        "reps": "10",
        "target": "32.5 lb",
-       "cue": "Tall chest, pull handle to belly, squeeze shoulder blades, 2 sec return. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 5 + 2.5. Nov 27: 30x10 x3 -> 32.5.",
+       "cue": "DONE Dec 8: 32.5x10 x3 - at the top again (2nd session). RAISE one step: 35 lb (25 + 10) 3x10.",
        "guide": 8,
        "weight": 32.5
       },
@@ -1554,7 +1558,7 @@
        "sets": 3,
        "reps": "10-12",
        "target": "30 lb",
-       "cue": "Pull bar to upper chest, elbows down, no leaning back or yanking. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 5. Nov 27: 32.5x6, 30x10, 30x10 -> 30 for all sets; 3x12 at 30 -> 32.5.",
+       "cue": "DONE Dec 8: 30x8, 30x10, 30x8 - sets 1 and 3 below 10. KEEP 30 lb (25 + 5) 3x10-12, same weight all 3 sets; 12 on every set before 32.5.",
        "guide": 9,
        "weight": 30
       },
@@ -1563,7 +1567,7 @@
        "sets": 2,
        "reps": "8/arm",
        "target": "Bar only, one arm; + 2.5 only if 2x8/arm is steady",
-       "cue": "ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Nov 27: two hands at 50 again - bar only, ONE arm, no plates.",
+       "cue": "DONE Dec 8: 50x12, 50x10 with two hands (target: bar only, ONE arm, no plates). KEEP: bar only, one arm, no plates - still waiting on Justin about two hands.",
        "guide": 10
       },
       {
@@ -1571,7 +1575,7 @@
        "sets": 2,
        "reps": "AMRAP clean",
        "target": "Floor, goal 2x24",
-       "cue": "Body straight like a plank, chest to floor. Stop the set when a rep isn't clean. Nov 27: 24, 20 -> goal 2x24.",
+       "cue": "DONE Dec 8: 24, 20 - set 1 hit 24. KEEP: floor, goal 2x24.",
        "guide": 11
       },
       {
@@ -1579,7 +1583,7 @@
        "sets": 2,
        "reps": "10-12",
        "target": "12.5 each",
-       "cue": "Both dials same number, set in the tray. Elbows pinned, no swinging. 2x12 clean -> +2.5 lb each. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Nov 27: 12.5x10 x2 -> stay at 12.5 until both sets hit 12.",
+       "cue": "DONE Dec 8: 12.5x12, 12.5x12 - both sets at the top. RAISE one step: 15 lb each (Bowflex) 2x10-12.",
        "guide": 12
       },
       {
@@ -1587,7 +1591,7 @@
        "sets": 2,
        "reps": "12-15",
        "target": "10 lb",
-       "cue": "Elbows pinned to sides, push down until arms straight, slow return. 2x15 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: one 10. Nov 27: 10x12 x2 -> stay at 10 until both sets hit 15.",
+       "cue": "DONE Dec 8: 10x15, 10x15 (rope) - both sets at the top of 12-15. RAISE one step: 12.5 lb (10 + 2.5) 2x12-15, same attachment (rope).",
        "guide": 9,
        "weight": 10
       },
@@ -1596,7 +1600,7 @@
        "sets": 2,
        "reps": "8-10/side",
        "target": "Bodyweight",
-       "cue": "Low back pressed into floor; slowly reach opposite arm and leg out (3-sec reach, 1-sec pause), return, switch sides. Nov 27: 10, 10 - slow.",
+       "cue": "DONE Dec 8: 10, 10 per side. KEEP: 2x8-10/side, slow (3-sec reach, 1-sec pause).",
        "guide": 14
       }
      ],
@@ -1623,7 +1627,7 @@
        "sets": 3,
        "reps": "8-10",
        "target": "80 lb",
-       "cue": "Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10 + 5 + 2.5/side.",
+       "cue": "Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10 + 5 + 2.5/side. Dec 5: 75x10 x3 -> 80.",
        "guide": 2,
        "weight": 80
       },
@@ -1632,7 +1636,7 @@
        "sets": 3,
        "reps": "8-10",
        "target": "70 lb",
-       "cue": "Flat back, push hips back, bar to just below knees, slow and controlled. All sets at the top with a flat back -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 30 lb bar + 10 + 10/side.",
+       "cue": "Flat back, push hips back, bar to just below knees, slow and controlled. All sets at the top with a flat back -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 30 lb bar + 10 + 10/side. Dec 5: 65x10 x3 -> 70.",
        "guide": 3,
        "weight": 70
       },
@@ -1640,26 +1644,26 @@
        "name": "Leg extensions (light)",
        "sets": 2,
        "reps": "12-15",
-       "target": "32.5 lb",
-       "cue": "Slow and controlled (2 sec up, 1 sec squeeze, 3 sec down), no kicking. 2x15 easy -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "target": "30 lb",
+       "cue": "Slow and controlled (2 sec up, 1 sec squeeze, 3 sec down), no kicking. 2x15 easy -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 5: 30x10 x2 (below 12) -> hold 30; 27.5 if still below 12.",
        "guide": 4,
-       "weight": 32.5
+       "weight": 30
       },
       {
        "name": "Calf raises (barbell, in rack)",
        "sets": 2,
        "reps": "15-20",
        "target": "60 lb",
-       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 5 + 2.5/side.",
+       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 5 + 2.5/side. Dec 5: 55x20 x2 (barbell) -> 60.",
        "guide": 5,
        "weight": 60
       },
       {
        "name": "Plank",
        "sets": 3,
-       "reps": "55 sec",
+       "reps": "60 sec",
        "target": "Bodyweight",
-       "cue": "Straight line head to heels, squeeze glutes and abs. Stop if hips sag.",
+       "cue": "Straight line head to heels, squeeze glutes and abs. Stop if hips sag. Dec 5: 55 x3 -> 60 sec holds.",
        "guide": 6
       }
      ],
@@ -1677,7 +1681,7 @@
        "sets": 3,
        "reps": "6-8",
        "target": "55 lb",
-       "cue": "Spotter + safeties. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 30 lb bar + 10 + 2.5/side.",
+       "cue": "Spotter + safeties. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 30 lb bar + 10 + 2.5/side. Dec 8: 50x8, 8, 9 -> 55 (Dec 2: 8, 8, 6).",
        "guide": 7,
        "weight": 55
       },
@@ -1686,33 +1690,33 @@
        "sets": 3,
        "reps": "10",
        "target": "35 lb",
-       "cue": "Tall chest, pull handle to belly, squeeze shoulder blades, 2 sec return. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 10.",
+       "cue": "Tall chest, pull handle to belly, squeeze shoulder blades, 2 sec return. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 10. Dec 2 and Dec 8: 32.5x10 x3 -> 35.",
        "guide": 8,
        "weight": 35
       },
       {
        "name": "Lat pulldown (light)",
        "sets": 3,
-       "reps": "10",
-       "target": "32.5 lb",
-       "cue": "Pull bar to upper chest, elbows down, no leaning back or yanking. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 5 + 2.5.",
+       "reps": "10-12",
+       "target": "30 lb",
+       "cue": "Pull bar to upper chest, elbows down, no leaning back or yanking. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 5. Dec 2: 30x10 x3; Dec 8: 8, 10, 8 -> hold 30 (3x10-12).",
        "guide": 9,
-       "weight": 32.5
+       "weight": 30
       },
       {
        "name": "Landmine press (45 lb Olympic bar in landmine)",
        "sets": 2,
        "reps": "8/arm",
-       "target": "Bar + 2.5, one arm (bar only if not steady yet)",
-       "cue": "ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "target": "Bar only, ONE arm (no plates)",
+       "cue": "ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 2/8: two hands at 50 again - bar only, ONE arm, no plates.",
        "guide": 10
       },
       {
        "name": "Push-ups (floor)",
        "sets": 2,
        "reps": "AMRAP clean",
-       "target": "Floor, goal 2x25",
-       "cue": "Body straight like a plank, chest to floor. Stop the set when a rep isn't clean.",
+       "target": "Floor, goal 2x24",
+       "cue": "Body straight like a plank, chest to floor. Stop the set when a rep isn't clean. Dec 2/8: 24, 20 -> goal 2x24.",
        "guide": 11
       },
       {
@@ -1720,7 +1724,7 @@
        "sets": 2,
        "reps": "10-12",
        "target": "15 each",
-       "cue": "Both dials same number, set in the tray. Elbows pinned, no swinging. 2x12 clean -> +2.5 lb each. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "cue": "Both dials same number, set in the tray. Elbows pinned, no swinging. 2x12 clean -> +2.5 lb each. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 8: 12x12 x2 -> 15 each.",
        "guide": 12
       },
       {
@@ -1728,7 +1732,7 @@
        "sets": 2,
        "reps": "12-15",
        "target": "12.5 lb",
-       "cue": "Elbows pinned to sides, push down until arms straight, slow return. 2x15 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 10 + 2.5.",
+       "cue": "Elbows pinned to sides, push down until arms straight, slow return. 2x15 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 10 + 2.5. Dec 8: 15x15 x2 (rope) -> 12.5.",
        "guide": 9,
        "weight": 12.5
       },
@@ -1737,7 +1741,7 @@
        "sets": 2,
        "reps": "10/side",
        "target": "Bodyweight",
-       "cue": "Low back pressed into floor; slowly reach opposite arm and leg out (3-sec reach, 1-sec pause), return, switch sides.",
+       "cue": "Low back pressed into floor; slowly reach opposite arm and leg out (3-sec reach, 1-sec pause), return, switch sides. Dec 2/8: 10, 10 - slow.",
        "guide": 14
       }
      ],
@@ -1755,7 +1759,7 @@
        "sets": 3,
        "reps": "8-10",
        "target": "80 lb",
-       "cue": "Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10 + 5 + 2.5/side.",
+       "cue": "Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10 + 5 + 2.5/side. Dec 5: 75x10 x3 -> 80.",
        "guide": 2,
        "weight": 80
       },
@@ -1764,7 +1768,7 @@
        "sets": 3,
        "reps": "8-10",
        "target": "70 lb",
-       "cue": "Flat back, push hips back, bar to just below knees, slow and controlled. All sets at the top with a flat back -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 30 lb bar + 10 + 10/side.",
+       "cue": "Flat back, push hips back, bar to just below knees, slow and controlled. All sets at the top with a flat back -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 30 lb bar + 10 + 10/side. Dec 5: 65x10 x3 -> 70.",
        "guide": 3,
        "weight": 70
       },
@@ -1772,26 +1776,26 @@
        "name": "Leg extensions (light)",
        "sets": 2,
        "reps": "12-15",
-       "target": "32.5 lb",
-       "cue": "Slow and controlled (2 sec up, 1 sec squeeze, 3 sec down), no kicking. 2x15 easy -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "target": "30 lb",
+       "cue": "Slow and controlled (2 sec up, 1 sec squeeze, 3 sec down), no kicking. 2x15 easy -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 5: 30x10 x2 (below 12) -> hold 30; 27.5 if still below 12.",
        "guide": 4,
-       "weight": 32.5
+       "weight": 30
       },
       {
        "name": "Calf raises (barbell, in rack)",
        "sets": 2,
        "reps": "15-20",
        "target": "60 lb",
-       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 5 + 2.5/side.",
+       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 5 + 2.5/side. Dec 5: 55x20 x2 (barbell) -> 60.",
        "guide": 5,
        "weight": 60
       },
       {
        "name": "Plank",
        "sets": 3,
-       "reps": "55 sec",
+       "reps": "60 sec",
        "target": "Bodyweight",
-       "cue": "Straight line head to heels, squeeze glutes and abs. Stop if hips sag.",
+       "cue": "Straight line head to heels, squeeze glutes and abs. Stop if hips sag. Dec 5: 55 x3 -> 60 sec holds.",
        "guide": 6
       }
      ],
@@ -1895,19 +1899,19 @@
        "name": "Squat (45 lb Olympic bar, in rack)",
        "sets": 2,
        "reps": "8",
-       "target": "70 lb",
-       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Load: 45 lb Olympic bar + 10 + 2.5/side.",
+       "target": "75 lb",
+       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Load: 45 lb Olympic bar + 10 + 5/side.",
        "guide": 2,
-       "weight": 70
+       "weight": 75
       },
       {
        "name": "Romanian deadlift (30 lb bar + plates)",
        "sets": 2,
        "reps": "8",
-       "target": "60 lb",
-       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. Flat back, push hips back, bar to just below knees, slow and controlled. All sets at the top with a flat back -> +5 lb (2.5/side). Load: 30 lb bar + 10 + 5/side.",
+       "target": "65 lb",
+       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. Flat back, push hips back, bar to just below knees, slow and controlled. All sets at the top with a flat back -> +5 lb (2.5/side). Load: 30 lb bar + 10 + 5 + 2.5/side.",
        "guide": 3,
-       "weight": 60
+       "weight": 65
       },
       {
        "name": "Leg extensions (light)",
@@ -1930,7 +1934,7 @@
       {
        "name": "Plank",
        "sets": 2,
-       "reps": "50 sec",
+       "reps": "55 sec",
        "target": "Bodyweight",
        "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. Straight line head to heels, squeeze glutes and abs. Stop if hips sag.",
        "guide": 6
@@ -2117,7 +2121,7 @@
        "name": "Landmine press (45 lb Olympic bar in landmine)",
        "sets": 2,
        "reps": "8/arm",
-       "target": "Bar + 2.5, one arm",
+       "target": "Bar only, ONE arm (no plates)",
        "cue": "ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
        "guide": 10
       },
@@ -2258,7 +2262,7 @@
        "name": "Landmine press (45 lb Olympic bar in landmine)",
        "sets": 2,
        "reps": "8/arm",
-       "target": "Bar + 2.5, one arm (+5 only if 2x8/arm is easy)",
+       "target": "Bar only, ONE arm (no plates)",
        "cue": "ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
        "guide": 10
       },
@@ -2327,10 +2331,10 @@
        "name": "Leg extensions (light)",
        "sets": 2,
        "reps": "12-15",
-       "target": "35 lb",
+       "target": "32.5 lb",
        "cue": "Slow and controlled (2 sec up, 1 sec squeeze, 3 sec down), no kicking. 2x15 easy -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
        "guide": 4,
-       "weight": 35
+       "weight": 32.5
       },
       {
        "name": "Calf raises (barbell, in rack)",
@@ -2390,7 +2394,7 @@
        "name": "Landmine press (45 lb Olympic bar in landmine)",
        "sets": 2,
        "reps": "8/arm",
-       "target": "Bar + 2.5, one arm (+5 only if 2x8/arm is easy)",
+       "target": "Bar only, ONE arm (no plates)",
        "cue": "ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
        "guide": 10
       },
@@ -2531,7 +2535,7 @@
        "name": "Landmine press (45 lb Olympic bar in landmine)",
        "sets": 2,
        "reps": "8/arm",
-       "target": "Bar + 5, one arm (only after +2.5 is easy)",
+       "target": "Bar only, ONE arm (no plates)",
        "cue": "ONE arm: hold the bar end at the shoulder, ribs down, press up and forward, all reps then switch arms. Two hands only if one arm is wobbly - still no plate. Add the smallest plate only when one-arm 2x8/arm is steady. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
        "guide": 10
       },
@@ -2723,19 +2727,19 @@
        "name": "Squat (45 lb Olympic bar, in rack)",
        "sets": 3,
        "reps": "5, 5, rep-PR",
-       "target": "70 lb",
-       "cue": "LIGHT week - no max testing. Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Load: 45 lb Olympic bar + 10 + 2.5/side.",
+       "target": "75 lb",
+       "cue": "LIGHT week - no max testing. Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Load: 45 lb Olympic bar + 10 + 5/side.",
        "guide": 2,
-       "weight": 70
+       "weight": 75
       },
       {
        "name": "Romanian deadlift (30 lb bar + plates)",
        "sets": 2,
        "reps": "8",
-       "target": "60 lb",
-       "cue": "LIGHT week - no max testing. Flat back, push hips back, bar to just below knees, slow and controlled. All sets at the top with a flat back -> +5 lb (2.5/side). Load: 30 lb bar + 10 + 5/side.",
+       "target": "65 lb",
+       "cue": "LIGHT week - no max testing. Flat back, push hips back, bar to just below knees, slow and controlled. All sets at the top with a flat back -> +5 lb (2.5/side). Load: 30 lb bar + 10 + 5 + 2.5/side.",
        "guide": 3,
-       "weight": 60
+       "weight": 65
       },
       {
        "name": "Leg extensions (light)",
