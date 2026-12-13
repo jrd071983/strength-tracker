@@ -98,7 +98,7 @@
     },
     {
      "label": "TARGETS (Dec 13, Upper)",
-     "text": "After Week 7 Day 2 Upper (Dec 13, felt OK): bench KEEP 55 (6, 6, 6), row RAISE 37.5 in Week 9 (35x10 x3), pulldown RAISE 32.5 3x10-12 in Week 9 (30x12 x3), landmine bar only two hands no plates (logged 50x12 x2 two hands), push-ups goal 2x24, curls HOLD 15 as the goal (15x8, then 12.5x12; if set 1 at 15 is under 10, both sets at 12.5), pushdowns no raise, Week 9 12.5 (used 10: 15, then 0), dead bug keep. Week 8 deload: bench 50, row 32.5, pulldown 30, curls 12.5, pushdowns 10."
+     "text": "After Week 7 Day 2 Upper (Dec 13, felt OK): bench KEEP 55 (6, 6, 6), row RAISE 37.5 in Week 9 (35x10 x3), pulldown RAISE 32.5 3x10-12 in Week 9 (30x12 x3), landmine 50 lb (45 lb bar + 2.5/side), two hands, from Week 8 (Justin confirmed the logged 50), push-ups goal 2x24, curls HOLD 15 as the goal (15x8, then 12.5x12; if set 1 at 15 is under 10, both sets at 12.5), pushdowns no raise, Week 9 12.5 (used 10: 15, then 12; the 0 was a typo), dead bug keep. Week 8 deload: bench 50, row 32.5, pulldown 30, curls 12.5, pushdowns 10."
     },
     {
      "label": "TARGETS (Dec 9, Lower)",
@@ -1716,7 +1716,7 @@
        "sets": 2,
        "reps": "10-12",
        "target": "Bar only, two hands (no plates)",
-       "cue": "DONE Dec 13: 50x12, 50x12, two hands (logged 50 = bar + a plate?). Target: 45 lb bar only, two hands, no plates. KEEP: bar only, two hands, no plates, 2x10-12.",
+       "cue": "DONE Dec 13: 50x12, 50x12, two hands - Justin confirmed 50 lb = 45 lb bar + 2.5/side, two hands. KEEP: 50 lb (45 lb bar + 2.5/side), two hands, 2x10-12 from Week 8. Switch to one arm later, once Justin says he's ready.",
        "guide": 10
       },
       {
@@ -1740,7 +1740,7 @@
        "sets": 2,
        "reps": "12-15",
        "target": "12.5 lb",
-       "cue": "DONE Dec 13: 10x15, then 10x0 (rope) - used 10, not the 12.5 target; set 2 logged 0 (not done? confirm). NO RAISE. Week 9: 12.5 lb (10 + 2.5) 2x12-15, rope. Week 8 deload 10.",
+       "cue": "DONE Dec 13: 10x15, 10x12 (rope) - set 2 was logged as 0; Justin confirmed 12. Used 10, not the 12.5 target, and set 2 was 12 (in range, below 15). NO RAISE. Week 9: 12.5 lb (10 + 2.5) 2x12-15, rope. Week 8 deload 10.",
        "guide": 9,
        "weight": 12.5
       },
@@ -1856,8 +1856,8 @@
        "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
        "reps": "10-12",
-       "target": "Bar only, two hands (no plates) - deload, easy",
-       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough.",
+       "target": "50 lb (45 lb bar + 2.5/side), two hands - deload, easy",
+       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. TWO hands, 50 lb = 45 lb bar + 2.5/side (Justin, Dec 13: the 50 lb on Dec 13 was the bar + 2.5/side; two hands until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough.",
        "guide": 10
       },
       {
@@ -1988,8 +1988,8 @@
        "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
        "reps": "10-12",
-       "target": "Bar only, two hands (no plates) - deload, easy",
-       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough.",
+       "target": "50 lb (45 lb bar + 2.5/side), two hands - deload, easy",
+       "cue": "DELOAD (Week 8): 2 sets (1 for dead bug), easy - a step under Week 7, never below proven weights. TWO hands, 50 lb = 45 lb bar + 2.5/side (Justin, Dec 13: the 50 lb on Dec 13 was the bar + 2.5/side; two hands until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough.",
        "guide": 10
       },
       {
@@ -2129,8 +2129,8 @@
        "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
        "reps": "10-12",
-       "target": "Bar only, two hands (no plates)",
-       "cue": "TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 13: two hands - bar only, two hands, no plates.",
+       "target": "50 lb (45 lb bar + 2.5/side), two hands",
+       "cue": "TWO hands, 50 lb = 45 lb bar + 2.5/side (Justin, Dec 13: the 50 lb on Dec 13 was the bar + 2.5/side; two hands until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 13: 50x12 x2, two hands (45 lb bar + 2.5/side) -> 50 lb, two hands.",
        "guide": 10
       },
       {
@@ -2154,7 +2154,7 @@
        "sets": 2,
        "reps": "12-15",
        "target": "12.5 lb",
-       "cue": "Elbows pinned to sides, push down until arms straight, slow return. 2x15 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 10 + 2.5. Dec 13: 10x15, 10x0 (rope; used 10, target 12.5) -> 12.5, rope.",
+       "cue": "Elbows pinned to sides, push down until arms straight, slow return. 2x15 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 10 + 2.5. Dec 13: 10x15, 10x12 (rope; used 10, target 12.5) -> 12.5, rope.",
        "guide": 9,
        "weight": 12.5
       },
@@ -2270,8 +2270,8 @@
        "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
        "reps": "10-12",
-       "target": "Bar only, two hands (no plates)",
-       "cue": "TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "target": "50 lb (45 lb bar + 2.5/side), two hands",
+       "cue": "TWO hands, 50 lb = 45 lb bar + 2.5/side (Justin, Dec 13: the 50 lb on Dec 13 was the bar + 2.5/side; two hands until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
        "guide": 10
       },
       {
@@ -2402,8 +2402,8 @@
        "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
        "reps": "10-12",
-       "target": "Bar only, two hands (no plates)",
-       "cue": "TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "target": "50 lb (45 lb bar + 2.5/side), two hands",
+       "cue": "TWO hands, 50 lb = 45 lb bar + 2.5/side (Justin, Dec 13: the 50 lb on Dec 13 was the bar + 2.5/side; two hands until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
        "guide": 10
       },
       {
@@ -2543,8 +2543,8 @@
        "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
        "reps": "10-12",
-       "target": "Bar only, two hands (no plates)",
-       "cue": "TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "target": "50 lb (45 lb bar + 2.5/side), two hands",
+       "cue": "TWO hands, 50 lb = 45 lb bar + 2.5/side (Justin, Dec 13: the 50 lb on Dec 13 was the bar + 2.5/side; two hands until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
        "guide": 10
       },
       {
@@ -2684,8 +2684,8 @@
        "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
        "reps": "10-12",
-       "target": "Bar only, two hands (no plates) - light",
-       "cue": "LIGHT week - no max testing. TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough.",
+       "target": "50 lb (45 lb bar + 2.5/side), two hands - light",
+       "cue": "LIGHT week - no max testing. TWO hands, 50 lb = 45 lb bar + 2.5/side (Justin, Dec 13: the 50 lb on Dec 13 was the bar + 2.5/side; two hands until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough.",
        "guide": 10
       },
       {
@@ -2816,8 +2816,8 @@
        "name": "Landmine press (45 lb bar, two hands)",
        "sets": 2,
        "reps": "10-12",
-       "target": "Bar only, two hands (no plates) - light",
-       "cue": "LIGHT week - no max testing. TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough.",
+       "target": "50 lb (45 lb bar + 2.5/side), two hands - light",
+       "cue": "LIGHT week - no max testing. TWO hands, 50 lb = 45 lb bar + 2.5/side (Justin, Dec 13: the 50 lb on Dec 13 was the bar + 2.5/side; two hands until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough.",
        "guide": 10
       },
       {
