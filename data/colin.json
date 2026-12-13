@@ -97,6 +97,10 @@
      "text": "After Week 4 Day 3 Upper (Nov 22, felt OK), one smallest step each for Week 5 Upper: bench 50 (30 lb bar + 10/side) 3x6-8, row 30, pulldown 32.5, curls 12.5 each (he used 10, not 15 - one step past the proven 10), push-ups goal 2x24. Kept: landmine bar only, ONE arm, no plates; pushdowns 10 (set 2 logged as 127 - typo); dead bug 2x8-10/side. Weeks 6-12 Upper one step at a time; Week 8 deload and Week 12 light never below proven weights."
     },
     {
+     "label": "TARGETS (Dec 13, Upper)",
+     "text": "After Week 7 Day 2 Upper (Dec 13, felt OK): bench KEEP 55 (6, 6, 6), row RAISE 37.5 in Week 9 (35x10 x3), pulldown RAISE 32.5 3x10-12 in Week 9 (30x12 x3), landmine bar only two hands no plates (logged 50x12 x2 two hands), push-ups goal 2x24, curls HOLD 15 as the goal (15x8, then 12.5x12; if set 1 at 15 is under 10, both sets at 12.5), pushdowns no raise, Week 9 12.5 (used 10: 15, then 0), dead bug keep. Week 8 deload: bench 50, row 32.5, pulldown 30, curls 12.5, pushdowns 10."
+    },
+    {
      "label": "TARGETS (Dec 9, Lower)",
      "text": "After Week 7 Day 1 Lower (Dec 9, felt EASY), every set at the top: W7D3 Lower squat 85 (45 lb bar + 10 + 10/side), RDL 75 (30 lb bar + 10 + 10 + 2.5/side), leg extensions 32.5 (2 sets), barbell calf raises 65 (45 lb bar + 10/side, 2 sets), plank hold 3x60 sec stricter bracing (at the 60 sec cap). Week 8 deload and Week 12 light at proven 80/70/30/60. W9 squat 85, RDL 75; W10-11 squat 90, RDL 80, leg ext 35, calf 70."
     },
@@ -1685,7 +1689,7 @@
        "sets": 3,
        "reps": "6-8",
        "target": "55 lb",
-       "cue": "Spotter + safeties. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 30 lb bar + 10 + 2.5/side. Dec 8: 50x8, 8, 9 -> 55 (Dec 2: 8, 8, 6).",
+       "cue": "DONE Dec 13: 55x6, 55x6, 55x6 - felt OK. First day at 55, all sets at the bottom of 6-8 (6). Spotter. KEEP 55 lb (30 lb bar + 10 + 2.5/side) 3x6-8. Week 8 deload 50, 2x8; Week 9 55, 3x6-8.",
        "guide": 7,
        "weight": 55
       },
@@ -1694,7 +1698,7 @@
        "sets": 3,
        "reps": "10",
        "target": "35 lb",
-       "cue": "Tall chest, pull handle to belly, squeeze shoulder blades, 2 sec return. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 10. Dec 2 and Dec 8: 32.5x10 x3 -> 35.",
+       "cue": "DONE Dec 13: 35x10, 35x10, 35x10 - all 3 sets at the top, same weight. RAISE one step: 37.5 lb (25 + 10 + 2.5) 3x10 in Week 9. Week 8 deload 32.5, 2x10.",
        "guide": 8,
        "weight": 35
       },
@@ -1703,7 +1707,7 @@
        "sets": 3,
        "reps": "10-12",
        "target": "30 lb",
-       "cue": "Pull bar to upper chest, elbows down, no leaning back or yanking. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 5. Dec 2: 30x10 x3; Dec 8: 8, 10, 8 -> hold 30 (3x10-12).",
+       "cue": "DONE Dec 13: 30x12, 30x12, 30x12 - all 3 sets at the top of 10-12. RAISE one step: 32.5 lb (25 + 5 + 2.5) 3x10-12 in Week 9. Week 8 deload 30, 2x10.",
        "guide": 9,
        "weight": 30
       },
@@ -1712,7 +1716,7 @@
        "sets": 2,
        "reps": "10-12",
        "target": "Bar only, two hands (no plates)",
-       "cue": "TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 2/8: two hands at 50 - Justin, Dec 8: two hands until he's strong enough. 45 lb bar only, two hands, no plates, 2x10-12.",
+       "cue": "DONE Dec 13: 50x12, 50x12, two hands (logged 50 = bar + a plate?). Target: 45 lb bar only, two hands, no plates. KEEP: bar only, two hands, no plates, 2x10-12.",
        "guide": 10
       },
       {
@@ -1720,7 +1724,7 @@
        "sets": 2,
        "reps": "AMRAP clean",
        "target": "Floor, goal 2x24",
-       "cue": "Body straight like a plank, chest to floor. Stop the set when a rep isn't clean. Dec 2/8: 24, 20 -> goal 2x24.",
+       "cue": "DONE Dec 13: 24, 20 - set 1 hit the 24 goal. KEEP: floor, goal 2x24.",
        "guide": 11
       },
       {
@@ -1728,7 +1732,7 @@
        "sets": 2,
        "reps": "10-12",
        "target": "15 each",
-       "cue": "Both dials same number, set in the tray. Elbows pinned, no swinging. 2x12 clean -> +2.5 lb each. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 8: 12x12 x2 -> 15 each.",
+       "cue": "DONE Dec 13: 15x8, then 12.5x12 - set 1 at 15 was under 10, set 2 dropped to 12.5. HOLD 15 as the goal: 15 lb each 2x10-12; if set 1 at 15 is under 10, do both sets at 12.5. Week 8 deload 12.5, 2x10.",
        "guide": 12
       },
       {
@@ -1736,7 +1740,7 @@
        "sets": 2,
        "reps": "12-15",
        "target": "12.5 lb",
-       "cue": "Elbows pinned to sides, push down until arms straight, slow return. 2x15 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 10 + 2.5. Dec 8: 15x15 x2 (rope) -> 12.5.",
+       "cue": "DONE Dec 13: 10x15, then 10x0 (rope) - used 10, not the 12.5 target; set 2 logged 0 (not done? confirm). NO RAISE. Week 9: 12.5 lb (10 + 2.5) 2x12-15, rope. Week 8 deload 10.",
        "guide": 9,
        "weight": 12.5
       },
@@ -1745,7 +1749,7 @@
        "sets": 2,
        "reps": "10/side",
        "target": "Bodyweight",
-       "cue": "Low back pressed into floor; slowly reach opposite arm and leg out (3-sec reach, 1-sec pause), return, switch sides. Dec 2/8: 10, 10 - slow.",
+       "cue": "DONE Dec 13: 10, 10 per side. KEEP: slow (3-sec reach, 1-sec pause).",
        "guide": 14
       }
      ],
@@ -2097,9 +2101,9 @@
       {
        "name": "Bench press (30 lb bar) - SPOTTER",
        "sets": 3,
-       "reps": "8-10",
+       "reps": "6-8",
        "target": "55 lb",
-       "cue": "Spotter + safeties. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 30 lb bar + 10 + 2.5/side.",
+       "cue": "Spotter + safeties. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 30 lb bar + 10 + 2.5/side. Dec 13: 55x6 x3 -> keep 55, 3x6-8.",
        "guide": 7,
        "weight": 55
       },
@@ -2107,17 +2111,17 @@
        "name": "Low cable row (light)",
        "sets": 3,
        "reps": "10",
-       "target": "35 lb",
-       "cue": "Tall chest, pull handle to belly, squeeze shoulder blades, 2 sec return. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 10.",
+       "target": "37.5 lb",
+       "cue": "Tall chest, pull handle to belly, squeeze shoulder blades, 2 sec return. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 10 + 2.5. Dec 13: 35x10 x3 -> 37.5.",
        "guide": 8,
-       "weight": 35
+       "weight": 37.5
       },
       {
        "name": "Lat pulldown (light)",
        "sets": 3,
-       "reps": "10",
+       "reps": "10-12",
        "target": "32.5 lb",
-       "cue": "Pull bar to upper chest, elbows down, no leaning back or yanking. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 5 + 2.5.",
+       "cue": "Pull bar to upper chest, elbows down, no leaning back or yanking. 3x10 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 25 + 5 + 2.5. Dec 13: 30x12 x3 -> 32.5, 3x10-12.",
        "guide": 9,
        "weight": 32.5
       },
@@ -2126,15 +2130,15 @@
        "sets": 2,
        "reps": "10-12",
        "target": "Bar only, two hands (no plates)",
-       "cue": "TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "cue": "TWO hands, 45 lb bar only, NO plates (Justin, Dec 8: rope and two arms until he's strong enough). Hold the bar end with both hands at the chest, stand tall, ribs down, press up and forward until the arms are straight, lower slowly. 2 sets of 10-12. Switch to one arm only once Dad says he is strong enough. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 13: two hands - bar only, two hands, no plates.",
        "guide": 10
       },
       {
        "name": "Push-ups (floor)",
        "sets": 2,
        "reps": "AMRAP clean",
-       "target": "Floor, beat your best",
-       "cue": "Body straight like a plank, chest to floor. Stop the set when a rep isn't clean.",
+       "target": "Floor, goal 2x24",
+       "cue": "Body straight like a plank, chest to floor. Stop the set when a rep isn't clean. Dec 13: 24, 20 -> goal 2x24.",
        "guide": 11
       },
       {
@@ -2142,7 +2146,7 @@
        "sets": 2,
        "reps": "10-12",
        "target": "15 each",
-       "cue": "Both dials same number, set in the tray. Elbows pinned, no swinging. 2x12 clean -> +2.5 lb each. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set.",
+       "cue": "Both dials same number, set in the tray. Elbows pinned, no swinging. 2x12 clean -> +2.5 lb each. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 13: 15x8, then 12.5x12 -> 15 each is the goal; if set 1 at 15 is under 10, do both sets at 12.5.",
        "guide": 12
       },
       {
@@ -2150,7 +2154,7 @@
        "sets": 2,
        "reps": "12-15",
        "target": "12.5 lb",
-       "cue": "Elbows pinned to sides, push down until arms straight, slow return. 2x15 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 10 + 2.5.",
+       "cue": "Elbows pinned to sides, push down until arms straight, slow return. 2x15 clean -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 10 + 2.5. Dec 13: 10x15, 10x0 (rope; used 10, target 12.5) -> 12.5, rope.",
        "guide": 9,
        "weight": 12.5
       },
@@ -2159,7 +2163,7 @@
        "sets": 2,
        "reps": "10/side",
        "target": "Bodyweight",
-       "cue": "Low back pressed into floor; slowly reach opposite arm and leg out (3-sec reach, 1-sec pause), return, switch sides.",
+       "cue": "Low back pressed into floor; slowly reach opposite arm and leg out (3-sec reach, 1-sec pause), return, switch sides. Dec 13: 10, 10 - slow.",
        "guide": 14
       }
      ],
