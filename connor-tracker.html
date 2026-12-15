@@ -121,21 +121,22 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:45}
   function sk(w, d) { return "w" + w + "d" + d; }
   function rec(w, d, create) { var k = sk(w, d); if (!S.sessions[k] && create) S.sessions[k] = { warm: {}, ex: {}, ch: {}, feel: "", notes: "" }; return S.sessions[k]; }
   function week(w) { return P.weeks[w - 1]; }
+  var NW = P.weeks.length;
   function sess(w, d) { return week(w).sessions[d - 1]; }
   function todayStr() { var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
   function parseDate(s) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ""); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
   function fmtShort(d) { return (d.getMonth() + 1) + "/" + d.getDate(); }
   function currentWeek() {
     var st = parseDate(S.startDate);
-    if (st) { var n = new Date(); n.setHours(0, 0, 0, 0); var w = Math.floor((n - st) / 864e5 / 7) + 1; return Math.min(12, Math.max(1, w)); }
-    for (var w2 = 1; w2 <= 12; w2++) for (var d = 1; d <= 3; d++) { var r = rec(w2, d); if (!r || !r.finished) return w2; }
-    return 12;
+    if (st) { var n = new Date(); n.setHours(0, 0, 0, 0); var w = Math.floor((n - st) / 864e5 / 7) + 1; return Math.min(NW, Math.max(1, w)); }
+    for (var w2 = 1; w2 <= NW; w2++) for (var d = 1; d <= 3; d++) { var r = rec(w2, d); if (!r || !r.finished) return w2; }
+    return NW;
   }
   function weekDates(w) { var st = parseDate(S.startDate); if (!st) return ""; var a = new Date(st); a.setDate(a.getDate() + (w - 1) * 7); var b = new Date(a); b.setDate(b.getDate() + 6); return fmtShort(a) + " - " + fmtShort(b); }
   function isChallengeDone(r) { return !!(r && r.ch && (r.ch.done || (r.ch.res || "").trim())); }
   function stats() {
     var done = 0, stk = [];
-    for (var w = 1; w <= 12; w++) for (var d = 1; d <= 3; d++) {
+    for (var w = 1; w <= NW; w++) for (var d = 1; d <= 3; d++) {
       var r = rec(w, d); if (!r) continue;
       if (r.finished) { done++; stk.push(STICKERS[(sess(w, d).num - 1) % STICKERS.length]); }
       if (sess(w, d).challenge && isChallengeDone(r)) stk.push("⭐");
@@ -165,13 +166,14 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:45}
   function home(w) {
     w = w || viewWeek || currentWeek(); viewWeek = w;
     var wk = week(w), st = stats(), cw = currentWeek();
-    var h = header("Hi " + esc(P.name) + "! " + (P.kid === "colin" ? "🏋️" : "💪"), "12-week strength plan • " + st.done + " of 36 workouts done");
+    var h = header("Hi " + esc(P.name) + "! " + (P.kid === "colin" ? "🏋️" : "💪"), NW + "-week strength plan • " + st.done + " of " + (3 * NW) + " workouts done");
     h += "<main class='wrap'>";
     h += "<div class='card'><div class='weekpick'><button data-act='wk' data-w='" + (w - 1) + "' " + (w <= 1 ? "disabled" : "") + " aria-label='Previous week'>‹<\/button>" +
-      "<div class='lbl'><span class='muted'>WEEK<\/span><b id='weeknum'>" + w + " <span class='muted' style='font-size:18px'>of 12<\/span><\/b>" +
+      "<div class='lbl'><span class='muted'>WEEK<\/span><b id='weeknum'>" + w + " <span class='muted' style='font-size:18px'>of " + NW + "<\/span><\/b>" +
       (S.startDate ? "<span class='muted small'>" + weekDates(w) + (w === cw ? " • this week" : "") + "<\/span>" : "") + "<\/div>" +
-      "<button data-act='wk' data-w='" + (w + 1) + "' " + (w >= 12 ? "disabled" : "") + " aria-label='Next week'>›<\/button><\/div>" +
+      "<button data-act='wk' data-w='" + (w + 1) + "' " + (w >= NW ? "disabled" : "") + " aria-label='Next week'>›<\/button><\/div>" +
       "<div style='text-align:center;margin-top:8px'>" + phaseBadges(wk) + "<\/div>" +
+      (NW > 12 ? "<div style='text-align:center;margin-top:8px'><select id='wkjump' aria-label='Jump to week' style='font-size:17px;min-height:44px;padding:4px 8px'>" + P.weeks.map(function (x, i) { return "<option value='" + (i + 1) + "'" + (i + 1 === w ? " selected" : "") + ">Week " + (i + 1) + (x.deload ? " (easy)" : x.record ? " (record)" : "") + "<\/option>"; }).join("") + "<\/select><\/div>" : "") +
       (w !== cw ? "<button class='btn ghost' data-act='wk' data-w='" + cw + "' style='min-height:48px;font-size:17px'>Jump to " + (S.startDate ? "this" : "next") + " week (" + cw + ")<\/button>" : "") + "<\/div>";
     wk.sessions.forEach(function (s) {
       var r = rec(w, s.dayIndex), started = r && (r.date || Object.keys(r.ex || {}).length);
@@ -235,8 +237,8 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:45}
     h += "<div class='card'><h2>How did it feel?<\/h2><div class='feel'>" + FEEL.map(function (f) { return "<button data-act='feel' data-v='" + f[0] + "' class='" + (r.feel === f[0] ? "on" : "") + "'><span>" + f[1] + "<\/span>" + f[0] + "<\/button>"; }).join("") + "<\/div>" +
       "<h2 style='margin-top:16px'>Notes<\/h2><textarea data-f='notes' placeholder='Anything fun, too easy, too hard, or anything that hurt?'>" + esc(r.notes || "") + "<\/textarea><\/div>";
     h += "<div class='saved' id='saved'><\/div><button class='btn green big' data-act='finish'>" + (r.finished ? "🎉 Finished! (tap for confetti)" : "🏁 Finish workout") + "<\/button>";
-    var nx = d < 3 ? [w, d + 1] : (w < 12 ? [w + 1, 1] : null);
-    h += "<div class='grid2'><a class='btn ghost' href='#/week/" + w + "'>🏠 Home<\/a>" + (nx ? "<a class='btn ghost' href='#/s/" + nx[0] + "/" + nx[1] + "'>Next ▶<\/a>" : "<a class='btn ghost' href='#/send/12'>📨 Send<\/a>") + "<\/div><\/main>";
+    var nx = d < 3 ? [w, d + 1] : (w < NW ? [w + 1, 1] : null);
+    h += "<div class='grid2'><a class='btn ghost' href='#/week/" + w + "'>🏠 Home<\/a>" + (nx ? "<a class='btn ghost' href='#/s/" + nx[0] + "/" + nx[1] + "'>Next ▶<\/a>" : "<a class='btn ghost' href='#/send/" + NW + "'>📨 Send<\/a>") + "<\/div><\/main>";
     return h;
   }
 
@@ -271,7 +273,7 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:45}
   }
   function weekHeader(w, part, of) {
     var wk = week(w), n = 0; for (var d = 1; d <= 3; d++) { var r = rec(w, d); if (r && r.finished) n++; }
-    return P.name + " - Week " + w + " of 12 (" + wk.phase + ")" + (of > 1 ? " - part " + part + "/" + of : "") + "\n" +
+    return P.name + " - Week " + w + " of " + NW + " (" + wk.phase + ")" + (of > 1 ? " - part " + part + "/" + of : "") + "\n" +
       (S.startDate ? "Dates: " + weekDates(w) + "\n" : "") + "Workouts finished: " + n + "/3";
   }
   function weekParts(w) {
@@ -301,7 +303,7 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:45}
   function send(w) {
     var parts = weekParts(w), all = parts.join("\n\n");
     var h = header("📨 Send week " + w, "Goes to " + esc(P.coachName) + ": " + esc(P.coachEmail), "#/week/" + w);
-    h += "<main class='wrap'><div class='card'><div class='weekpick'><a class='iconbtn' style='background:var(--soft);color:var(--ink)' href='#/send/" + Math.max(1, w - 1) + "'>‹<\/a><div class='lbl'><b>Week " + w + "<\/b><\/div><a class='iconbtn' style='background:var(--soft);color:var(--ink)' href='#/send/" + Math.min(12, w + 1) + "'>›<\/a><\/div><\/div>";
+    h += "<main class='wrap'><div class='card'><div class='weekpick'><a class='iconbtn' style='background:var(--soft);color:var(--ink)' href='#/send/" + Math.max(1, w - 1) + "'>‹<\/a><div class='lbl'><b>Week " + w + "<\/b><\/div><a class='iconbtn' style='background:var(--soft);color:var(--ink)' href='#/send/" + Math.min(NW, w + 1) + "'>›<\/a><\/div><\/div>";
     h += "<div class='card'><h2>Week notes (optional)<\/h2><textarea data-f='weeknote' data-w='" + w + "' placeholder='Missed days, what was fun, too easy / too hard, anything that hurt'>" + esc(S.weekNotes[w] || "") + "<\/textarea><div class='saved' id='saved'><\/div><\/div>";
     parts.forEach(function (p, i) {
       h += "<a class='btn big' id='mail" + i + "' href='" + esc(mailto(w, p, i, parts.length)) + "'>✉️ Email " + (parts.length > 1 ? "part " + (i + 1) + " of " + parts.length : "results") + "<\/a>";
@@ -384,7 +386,7 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:45}
   /* ---------------- router & events ---------------- */
   function route() { var p = (location.hash || "#/home").slice(2).split("/"); return p; }
   function render() {
-    var p = route(), w = Math.min(12, Math.max(1, parseInt(p[1], 10) || 0)) || null;
+    var p = route(), w = Math.min(NW, Math.max(1, parseInt(p[1], 10) || 0)) || null;
     var html;
     if (p[0] === "s" && w && +p[2] >= 1 && +p[2] <= 3) { viewWeek = w; html = session(w, +p[2]); document.title = P.name + " • Week " + w + " Day " + p[2]; }
     else if (p[0] === "send") { w = w || viewWeek || currentWeek(); viewWeek = w; html = send(w); document.title = P.name + " • Send week " + w; }
@@ -426,7 +428,7 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:45}
     else if (a0) { var y = scrollY, fe = document.activeElement && document.activeElement.getAttribute("data-f"); app.innerHTML = send(w); scrollTo(0, y); if (fe) { var t = app.querySelector("[data-f=" + fe + "]"); t.focus(); t.setSelectionRange(t.value.length, t.value.length); } }
   }
   document.addEventListener("input", function (ev) { if (ev.target.type !== "checkbox") onField(ev); });
-  document.addEventListener("change", function (ev) { var t = ev.target; if (t.id === "importFile" && t.files && t.files[0]) { var fr = new FileReader(); fr.onload = function () { doImport(fr.result); }; fr.readAsText(t.files[0]); return; } if (t.type === "checkbox" || t.id === "startDate") onField(ev); });
+  document.addEventListener("change", function (ev) { var t = ev.target; if (t.id === "wkjump") { viewWeek = +t.value; location.hash = "#/week/" + viewWeek; return; } if (t.id === "importFile" && t.files && t.files[0]) { var fr = new FileReader(); fr.onload = function () { doImport(fr.result); }; fr.readAsText(t.files[0]); return; } if (t.type === "checkbox" || t.id === "startDate") onField(ev); });
   document.addEventListener("click", function (ev) {
     var b = ev.target.closest("[data-act]"); if (!b) return;
     var a = b.getAttribute("data-act"), c = ctx();
