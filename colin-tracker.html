@@ -151,7 +151,7 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:45}
     return h;
   }
   function typeEmoji(t) { return t === "Lower" ? "🦵" : "💪"; }
-  function noWeight(ex) { return isTime(ex.reps) || /plank|dead bug|hang|push-up/i.test(ex.name); }
+  function noWeight(ex) { return isTime(ex.reps) || /plank|dead bug|hang|push-up|pull-up|chin-up|hollow|bird dog/i.test(ex.name); }
   function isTime(reps) { return /sec|\d\s*s\b|hold/i.test(reps); }
   function shortName(n) { return String(n).replace(/\s*\([^)]*\)/g, "").replace(/\s*-\s*SPOTTER/i, "").replace(/^FUN CHALLENGE(\s*\/\s*)?:?\s*/i, "").trim(); }
   function header(title, sub, back) {
