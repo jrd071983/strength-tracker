@@ -101,6 +101,10 @@
      "text": "After Week 7 Day 2 Upper (Dec 13, felt OK): bench KEEP 55 (6, 6, 6), row RAISE 37.5 in Week 9 (35x10 x3), pulldown RAISE 32.5 3x10-12 in Week 9 (30x12 x3), landmine 50 lb (45 lb bar + 2.5/side), two hands, from Week 8 (Justin confirmed the logged 50), push-ups goal 2x24, curls HOLD 15 as the goal (15x8, then 12.5x12; if set 1 at 15 is under 10, both sets at 12.5), pushdowns no raise, Week 9 12.5 (used 10: 15, then 12; the 0 was a typo), dead bug keep. Week 8 deload: bench 50, row 32.5, pulldown 30, curls 12.5, pushdowns 10."
     },
     {
+     "label": "TARGETS (Dec 16, Lower)",
+     "text": "After Week 7 Day 3 Lower (Dec 16, felt OK, from Colin's email): squat RAISE 90 (45 lb bar + 10 + 10 + 2.5/side) 3x8-10 in Week 9 (85x10 x3); RDL KEEP 75 (30 lb bar + 10 + 10 + 2.5/side) in Week 9 - he used 70 (70x10 x3), so 75 is one step past the proven 70; leg extensions RAISE 35 3x12-15 and barbell calf raises RAISE 70 (45 lb bar + 10 + 2.5/side) 3x15-20 in Week 9 (32.5x15 x3, 65x20 x3, first 3-set session); plank KEEP 3x60 sec strict. Week 8 deload unchanged: squat 80, RDL 70, leg ext 30, calves 60 (2 sets), plank 2x60 sec. Weeks 10-11 Lower unchanged (squat 90, RDL 80, leg ext 35, calves 70). Week 12 light moved up to the weights proven on Dec 16: squat 85, RDL 70, leg ext 32.5, calves 65 (2 sets)."
+    },
+    {
      "label": "TARGETS (Dec 9, Lower)",
      "text": "After Week 7 Day 1 Lower (Dec 9, felt EASY), every set at the top: W7D3 Lower squat 85 (45 lb bar + 10 + 10/side), RDL 75 (30 lb bar + 10 + 10 + 2.5/side), leg extensions 32.5 (2 sets), barbell calf raises 65 (45 lb bar + 10/side, 2 sets), plank hold 3x60 sec stricter bracing (at the 60 sec cap). Week 8 deload and Week 12 light at proven 80/70/30/60. W9 squat 85, RDL 75; W10-11 squat 90, RDL 80, leg ext 35, calf 70."
     },
@@ -2097,10 +2101,10 @@
        "name": "Squat (45 lb Olympic bar, in rack)",
        "sets": 3,
        "reps": "8-10",
-       "target": "85 lb",
-       "cue": "Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10 + 10/side.",
+       "target": "90 lb",
+       "cue": "Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10 + 10 + 2.5/side.",
        "guide": 2,
-       "weight": 85
+       "weight": 90
       },
       {
        "name": "Romanian deadlift (30 lb bar + plates)",
@@ -2115,19 +2119,19 @@
        "name": "Leg extensions (light)",
        "sets": 3,
        "reps": "12-15",
-       "target": "32.5 lb",
+       "target": "35 lb",
        "cue": "Slow and controlled (2 sec up, 1 sec squeeze, 3 sec down), no kicking. 3x15 easy -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 16 (Justin): 3 sets from W7D3 on - same weight for all 3 sets. All 3 sets at the top of the range -> one small step next time.",
        "guide": 4,
-       "weight": 32.5
+       "weight": 35
       },
       {
        "name": "Calf raises (barbell, in rack)",
        "sets": 3,
        "reps": "15-20",
-       "target": "65 lb",
-       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 3x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10/side. Dec 16 (Justin): 3 sets from W7D3 on - same weight for all 3 sets. All 3 sets at the top of the range -> one small step next time.",
+       "target": "70 lb",
+       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 3x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10 + 2.5/side. Dec 16 (Justin): 3 sets from W7D3 on - same weight for all 3 sets. All 3 sets at the top of the range -> one small step next time.",
        "guide": 5,
-       "weight": 65
+       "weight": 70
       },
       {
        "name": "Plank",
@@ -2229,10 +2233,10 @@
        "name": "Squat (45 lb Olympic bar, in rack)",
        "sets": 3,
        "reps": "8-10",
-       "target": "85 lb",
-       "cue": "Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10 + 10/side.",
+       "target": "90 lb",
+       "cue": "Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10 + 10 + 2.5/side.",
        "guide": 2,
-       "weight": 85
+       "weight": 90
       },
       {
        "name": "Romanian deadlift (30 lb bar + plates)",
@@ -2247,19 +2251,19 @@
        "name": "Leg extensions (light)",
        "sets": 3,
        "reps": "12-15",
-       "target": "32.5 lb",
+       "target": "35 lb",
        "cue": "Slow and controlled (2 sec up, 1 sec squeeze, 3 sec down), no kicking. 3x15 easy -> +2.5 lb. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Dec 16 (Justin): 3 sets from W7D3 on - same weight for all 3 sets. All 3 sets at the top of the range -> one small step next time.",
        "guide": 4,
-       "weight": 32.5
+       "weight": 35
       },
       {
        "name": "Calf raises (barbell, in rack)",
        "sets": 3,
        "reps": "15-20",
-       "target": "65 lb",
-       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 3x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10/side. Dec 16 (Justin): 3 sets from W7D3 on - same weight for all 3 sets. All 3 sets at the top of the range -> one small step next time.",
+       "target": "70 lb",
+       "cue": "BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 3x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Move up to a planned step only if every set hit the top of the range last time with clean form; otherwise repeat the last weight. Set the weight BEFORE the session and keep it for every set. Load: 45 lb Olympic bar + 10 + 2.5/side. Dec 16 (Justin): 3 sets from W7D3 on - same weight for all 3 sets. All 3 sets at the top of the range -> one small step next time.",
        "guide": 5,
-       "weight": 65
+       "weight": 70
       },
       {
        "name": "Plank",
@@ -2784,10 +2788,10 @@
        "name": "Squat (45 lb Olympic bar, in rack)",
        "sets": 3,
        "reps": "5, 5, rep-PR",
-       "target": "80 lb",
-       "cue": "LIGHT week - no max testing. Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Load: 45 lb Olympic bar + 10 + 5 + 2.5/side.",
+       "target": "85 lb",
+       "cue": "LIGHT week - no max testing. Safeties set + spotter. Chest up, knees track over toes, hips to at least parallel. All 3 sets at the top -> +5 lb (2.5/side). Load: 45 lb Olympic bar + 10 + 10/side.",
        "guide": 2,
-       "weight": 80
+       "weight": 85
       },
       {
        "name": "Romanian deadlift (30 lb bar + plates)",
@@ -2802,19 +2806,19 @@
        "name": "Leg extensions (light)",
        "sets": 2,
        "reps": "12",
-       "target": "30 lb",
+       "target": "32.5 lb",
        "cue": "LIGHT week - no max testing. Slow and controlled (2 sec up, 1 sec squeeze, 3 sec down), no kicking. 2x15 easy -> +2.5 lb.",
        "guide": 4,
-       "weight": 30
+       "weight": 32.5
       },
       {
        "name": "Calf raises (barbell, in rack)",
        "sets": 2,
        "reps": "12",
-       "target": "60 lb",
-       "cue": "LIGHT week - no max testing. BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Load: 45 lb Olympic bar + 5 + 2.5/side.",
+       "target": "65 lb",
+       "cue": "LIGHT week - no max testing. BARBELL calf raise in the rack (from Week 6; Justin confirmed Nov 29 that the 55 lb calf raises were barbell). Safeties set just below the bar, grown-up watching. Bar across the upper back like a squat, balls of feet on a step or 45 lb plate, rise onto toes, pause 1 sec, lower slowly. 2x20 clean -> +5 lb (2.5/side). Loads assume the 45 lb Olympic bar. Load: 45 lb Olympic bar + 10/side.",
        "guide": 5,
-       "weight": 60
+       "weight": 65
       },
       {
        "name": "Plank",
