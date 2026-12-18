@@ -53,7 +53,8 @@
     if (wk.baseline) h += "<span class='badge base'>📏 Baseline week</span>";
     return h;
   }
-  function typeEmoji(t) { return t === "Lower" ? "🦵" : "💪"; }
+  function typeEmoji(t) { return (t === "Lower" || t === "Legs") ? "🦵" : "💪"; }
+  function typeClass(t) { return String(t).replace(/&/g, " ").trim().replace(/\s+/g, "-"); }   /* Dec 18: safe CSS class for "Chest & Back" / "Arms & Shoulders" */
   function noWeight(ex) { return isTime(ex.reps) || /plank|dead bug|hang|push-up|pull-up|chin-up|hollow|bird dog/i.test(ex.name); }
   function isTime(reps) { return /sec|\d\s*s\b|hold/i.test(reps); }
   function shortName(n) { return String(n).replace(/\s*\([^)]*\)/g, "").replace(/\s*-\s*SPOTTER/i, "").replace(/^FUN CHALLENGE(\s*\/\s*)?:?\s*/i, "").trim(); }
@@ -81,7 +82,7 @@
     wk.sessions.forEach(function (s) {
       var r = rec(w, s.dayIndex), started = r && (r.date || Object.keys(r.ex || {}).length);
       h += "<a class='sess " + (r && r.finished ? "done" : "") + "' href='#/s/" + w + "/" + s.dayIndex + "' style='text-decoration:none;color:inherit;display:flex'>" +
-        "<span class='emo'>" + typeEmoji(s.type) + "</span><span class='t'><b>Day " + s.dayIndex + " · <span class='type-" + s.type + "'>" + s.type.toUpperCase() + "</span></b>" +
+        "<span class='emo'>" + typeEmoji(s.type) + "</span><span class='t'><b>Day " + s.dayIndex + " · <span class='type-" + typeClass(s.type) + "'>" + s.type.toUpperCase() + "</span></b>" +
         "<span class='muted'>Workout #" + s.num + " • try " + esc(s.day) + (r && r.finished ? " • done!" : started ? " • started" : "") + "</span></span>" +
         "<span class='stk'>" + (r && r.finished ? STICKERS[(s.num - 1) % STICKERS.length] : "▶️") + "</span></a>";
     });

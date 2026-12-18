@@ -104,8 +104,8 @@
      "text": "Upper and Lower days can be done on back-to-back days (e.g., around practices), but NEVER do two of the same type (Upper + Upper or Lower + Lower) on consecutive days. Aim for at least one full rest day each week, and skip or go light on Lower day right before a game if legs are tired."
     },
     {
-     "label": "Lower / Upper rotation",
-     "text": "Alternate Lower and Upper days. Odd weeks (1,3,5,7,9,11): Lower, Upper, Lower. Even weeks (2,4,6,8,10,12): Upper, Lower, Upper. The days keep alternating across weeks (L-U-L | U-L-U | L-U-L ...), and each day type is done 78 times over the 52 weeks."
+     "label": "Schedule / rotation",
+     "text": "Weeks 1-7: alternate Lower and Upper days (odd weeks Lower, Upper, Lower; even weeks Upper, Lower, Upper). WEEKS 8-10 (Dec 18, 2026; later weeks to follow): Day 1 = CHEST & BACK (push-ups, dumbbell floor press, one-arm row, lat pulldown, seated low cable row, TRX row, dead hang), Day 2 = LEGS (squat, reverse lunge, RDL, step-up, calf raises, leg extension, wall sit, plank + side planks; no glute bridges), Day 3 = ARMS & SHOULDERS (overhead press, cable face pull, biceps curl, cable triceps pushdown, hammer curl, dead bug). Each body part is trained once a week; every session ends with a fun challenge. Week 8 = 2 clean sets at regular Week 7 weights (new exercises at light technique weights)."
     },
     {
      "label": "LOWER day",
@@ -492,6 +492,36 @@
    "name": "Hammer curl, single-arm press, triceps extension",
    "day": "Upper",
    "how": "Hammer curl: Bowflex in each hand, palms facing each other, elbows pinned. Single-arm overhead press: one Bowflex at the shoulder, belly and glutes tight, press straight up, no leaning back. Overhead triceps extension: one light Bowflex held with both hands overhead, elbows near the ears, lower behind the head slowly and straighten. Adult sets the dials and stays close."
+  },
+  {
+   "name": "Dumbbell floor press (Bowflex) - NEW from week 8",
+   "day": "Chest & Back",
+   "how": "Lie on your back on the floor, knees bent, feet flat. Hold a Bowflex in each hand (5 lb each in week 8; adult sets both dials the same), starting at chest level with elbows about 45 degrees from the body. Press straight up until the arms are straight over the chest, then lower slowly until the upper arms lightly touch the floor. The floor stops the elbows, so it is a safe way to learn pressing. Wrists straight, no bouncing. Later phases: 7.5-10 lb each hand, or the same press lying on the flat bench."
+  },
+  {
+   "name": "Seated low cable row (Mikolo F4 low pulley) - NEW from week 8",
+   "day": "Chest & Back",
+   "how": "Adult sets up the low pulley and a light load (10 lb in week 8). Sit tall facing the low pulley, feet on the foot plate or flat on the floor, knees slightly bent. Grab the handle with arms long, pull it to the belly button by driving the elbows back, squeeze the shoulder blades together, then return slowly for 3 seconds. Stay tall - no rocking or leaning far back."
+  },
+  {
+   "name": "Wall sit - NEW from week 8",
+   "day": "Legs",
+   "how": "Stand with your back flat against a wall and slide down until the knees are bent about 90 degrees (higher = easier), feet flat about a foot in front of the knees. Hold for the time on the plan, breathe, then walk the feet in and stand up. Bodyweight only. Stop if the knees hurt and tell a grown-up."
+  },
+  {
+   "name": "Cable face pull (high pulley) - NEW from week 8",
+   "day": "Arms & Shoulders",
+   "how": "Adult sets the pulley high with a light load (5 lb in week 8). Hold the rope with both hands, palms facing each other, and step back so the cable is tight. Pull the rope toward your face, letting the hands split apart beside the ears, elbows high, and squeeze the shoulder blades. Return slowly. Stand tall without leaning back. Great for shoulder health and posture."
+  },
+  {
+   "name": "Cable triceps pushdown (high pulley) - NEW from week 8",
+   "day": "Arms & Shoulders",
+   "how": "Adult sets the pulley high with a light load (5 lb in week 8). Hold the rope or bar, tuck the elbows at your sides and stand tall with a slight forward lean. Push down until the arms are straight, squeeze, then let it rise slowly back to about chest height. Only the forearms move; the elbows stay pinned."
+  },
+  {
+   "name": "Hammer curl (Bowflex dumbbells) - NEW from week 8",
+   "day": "Arms & Shoulders",
+   "how": "Stand tall with a Bowflex (5 lb) in each hand, palms facing each other like holding hammers. Keep the elbows pinned at your sides, curl up, squeeze, and take 2 seconds to lower. No swinging or leaning back. Adult sets both dials on each dumbbell to the same number."
   }
  ],
  "weeks": [
@@ -2218,7 +2248,7 @@
     {
      "num": 22,
      "day": "Mon",
-     "type": "Upper",
+     "type": "Chest & Back",
      "exercises": [
       {
        "name": "Push-ups (incline -> floor)",
@@ -2227,6 +2257,14 @@
        "target": "Rack bar at week-1 height (hip)",
        "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Body straight like a plank, chest to the bar/bench, elbows at a 45-degree angle. Go lower only after all sets feel EASY with good form. Finish with 3 slow floor push-ups (3 seconds down, use knees to come up if needed).",
        "guide": 10
+      },
+      {
+       "name": "Dumbbell floor press (Bowflex)",
+       "sets": 2,
+       "reps": "10-12",
+       "target": "5 lb each hand (Bowflex), lying on the floor",
+       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). NEW: Lie on your back on the floor, knees bent, feet flat. A Bowflex in each hand (adult sets both dials the same), start at the chest, elbows about 45 degrees from the body. Press up until arms are straight over the chest, lower slowly until the upper arms lightly touch the floor (the floor stops the elbows - that's why it's safe). Wrists straight, no bouncing.",
+       "guide": 31
       },
       {
        "name": "One-arm row (Bowflex dumbbell)",
@@ -2245,6 +2283,14 @@
        "guide": 12
       },
       {
+       "name": "Seated low cable row (Mikolo F4 low pulley)",
+       "sets": 2,
+       "reps": "12-15",
+       "target": "10 lb (two 5 lb plates), light - learn the form",
+       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). NEW: Sit tall facing the low pulley, feet on the foot plate or flat on the floor, knees slightly bent. Grab the handle with arms long, sit up straight, pull the handle to your belly button by driving the elbows back, squeeze the shoulder blades, return slowly for 3 seconds. Don't lean way back or rock. New exercise: light weight to learn the form.",
+       "guide": 32
+      },
+      {
        "name": "TRX row (body angle)",
        "sets": 2,
        "reps": "12",
@@ -2253,40 +2299,16 @@
        "guide": 13
       },
       {
-       "name": "Overhead press (form practice)",
-       "sets": 2,
-       "reps": "12",
-       "target": "EZ curl bar (15 lb)",
-       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Stand tall, squeeze glutes, ribs down, press straight up, lower slowly to shoulders. Squeeze belly and glutes - don't lean back.",
-       "guide": 14
-      },
-      {
        "name": "Dead hang (pull-up bar)",
        "sets": 2,
        "reps": "20-25 sec",
        "target": "Dead hang",
        "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Adult lifts him to the bar or uses a step. Arms long, shoulders 'away from ears'. Let go before grip gives out; step down, don't drop.",
        "guide": 15
-      },
-      {
-       "name": "Dead bug (core)",
-       "sets": 2,
-       "reps": "12/side",
-       "target": "Dead bug, 3-sec reach",
-       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Low back pressed into the floor. Slowly reach opposite arm and leg out, breathe out, return, switch.",
-       "guide": 16
-      },
-      {
-       "name": "Biceps curl (Bowflex dumbbells)",
-       "sets": 2,
-       "reps": "12, then 10-12",
-       "target": "Set 1: 5 lb in each hand x12. Set 2: 7.5 lb in each hand x10-12 (both dials the same). If a set feels HARD, go back to 5 lb.",
-       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Stand tall, elbows pinned at your sides, palms up. Curl up, squeeze, then 2 seconds down. No swinging or leaning back. Adult sets BOTH dials on each dumbbell to the same number in the tray. Set 2 uses 7.5 lb in each hand now that a grown-up checked your form. If a set feels HARD or your elbows swing, go back to 5 lb in each hand.",
-       "guide": 17
       }
      ],
      "challenge": {
-      "name": "FUN CHALLENGE: Plank shoulder taps: 10 each hand",
+      "name": "FUN CHALLENGE: Superman hold: 3 x 10 sec",
       "sets": 1,
       "reps": "Do it / beat it",
       "target": "Bodyweight",
@@ -2299,7 +2321,7 @@
     {
      "num": 23,
      "day": "Wed",
-     "type": "Lower",
+     "type": "Legs",
      "exercises": [
       {
        "name": "Squat",
@@ -2342,24 +2364,32 @@
        "guide": 7
       },
       {
-       "name": "Plank + side planks",
-       "sets": 2,
-       "reps": "20s + 10-15s/side",
-       "target": "Front, then each side",
-       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Straight line head to heels, squeeze glutes and belly, breathe. Stop the hold when hips sag.",
-       "guide": 8
-      },
-      {
        "name": "Leg extension (bench attachment)",
        "sets": 2,
        "reps": "15",
        "target": "Two 5 lb plates (10 lb). If a set feels HARD, form slips or knees feel funny, go back to one 5 lb plate",
        "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Adult supervises and sets it up. Sit tall, back against the pad, roller pad on the lower shins, toes pointed up. Lift slowly for 2 seconds, squeeze, lower for 3 seconds. No kicking or swinging. Stop if your knees hurt and tell a grown-up.",
        "guide": 9
+      },
+      {
+       "name": "Wall sit",
+       "sets": 2,
+       "reps": "20-30 sec",
+       "target": "20-30 sec hold, bodyweight",
+       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). NEW: Back flat against a wall, slide down until knees are bent about 90 degrees (higher is easier), feet flat about a foot in front of the knees. Hold, breathe, stand up by walking the feet in. Stop if the knees hurt. Fun: count out loud or see if you can beat last time.",
+       "guide": 33
+      },
+      {
+       "name": "Plank + side planks",
+       "sets": 2,
+       "reps": "20s + 10-15s/side",
+       "target": "Front, then each side",
+       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Straight line head to heels, squeeze glutes and belly, breathe. Stop the hold when hips sag.",
+       "guide": 8
       }
      ],
      "challenge": {
-      "name": "FUN CHALLENGE: Bear crawl: 2 trips of 20 ft",
+      "name": "FUN CHALLENGE: Soft-landing broad jumps: 5 jumps, land QUIET",
       "sets": 1,
       "reps": "Do it / beat it",
       "target": "Bodyweight",
@@ -2372,40 +2402,8 @@
     {
      "num": 24,
      "day": "Fri",
-     "type": "Upper",
+     "type": "Arms & Shoulders",
      "exercises": [
-      {
-       "name": "Push-ups (incline -> floor)",
-       "sets": 2,
-       "reps": "8",
-       "target": "Rack bar at week-1 height (hip)",
-       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Body straight like a plank, chest to the bar/bench, elbows at a 45-degree angle. Go lower only after all sets feel EASY with good form. Finish with 3 slow floor push-ups (3 seconds down, use knees to come up if needed).",
-       "guide": 10
-      },
-      {
-       "name": "One-arm row (Bowflex dumbbell)",
-       "sets": 2,
-       "reps": "12/arm",
-       "target": "Bowflex 15 lb (hold here - no automatic increases)",
-       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). One hand and knee on the bench, flat back. Pull the dumbbell to the hip, squeeze, lower slowly. Adult sets the Bowflex dials (both ends the same) in the tray.",
-       "guide": 11
-      },
-      {
-       "name": "Lat pulldown (light)",
-       "sets": 2,
-       "reps": "12-15",
-       "target": "12.5 lb, 3-sec return. If a set feels HARD, go back to 10 lb",
-       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Pull bar to upper chest, elbows down, no leaning back or yanking, slow up.",
-       "guide": 12
-      },
-      {
-       "name": "TRX row (body angle)",
-       "sets": 2,
-       "reps": "12",
-       "target": "Same, or 1 small step in if EASY",
-       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Hold the handles, lean back with a straight body (plank), pull chest to hands, squeeze shoulder blades, 2 sec back. More upright = easier; feet closer to the anchor = harder.",
-       "guide": 13
-      },
       {
        "name": "Overhead press (form practice)",
        "sets": 2,
@@ -2415,20 +2413,12 @@
        "guide": 14
       },
       {
-       "name": "Dead hang (pull-up bar)",
+       "name": "Cable face pull (high pulley)",
        "sets": 2,
-       "reps": "20-25 sec",
-       "target": "Dead hang",
-       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Adult lifts him to the bar or uses a step. Arms long, shoulders 'away from ears'. Let go before grip gives out; step down, don't drop.",
-       "guide": 15
-      },
-      {
-       "name": "Dead bug (core)",
-       "sets": 2,
-       "reps": "12/side",
-       "target": "Dead bug, 3-sec reach",
-       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Low back pressed into the floor. Slowly reach opposite arm and leg out, breathe out, return, switch.",
-       "guide": 16
+       "reps": "12-15",
+       "target": "5 lb (one 5 lb plate), light - learn the form",
+       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). NEW: Set the pulley high (adult sets it up). Hold the rope with both hands, palms facing each other, step back so the cable is tight. Pull the rope toward your face, hands splitting apart beside your ears, elbows high, squeeze the shoulder blades. Return slowly. Stand tall, no leaning back. Great for shoulders and posture! New exercise: light weight to learn the form.",
+       "guide": 34
       },
       {
        "name": "Biceps curl (Bowflex dumbbells)",
@@ -2437,15 +2427,39 @@
        "target": "Set 1: 5 lb in each hand x12. Set 2: 7.5 lb in each hand x10-12 (both dials the same). If a set feels HARD, go back to 5 lb.",
        "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Stand tall, elbows pinned at your sides, palms up. Curl up, squeeze, then 2 seconds down. No swinging or leaning back. Adult sets BOTH dials on each dumbbell to the same number in the tray. Set 2 uses 7.5 lb in each hand now that a grown-up checked your form. If a set feels HARD or your elbows swing, go back to 5 lb in each hand.",
        "guide": 17
+      },
+      {
+       "name": "Cable triceps pushdown (high pulley)",
+       "sets": 2,
+       "reps": "12-15",
+       "target": "5 lb (one 5 lb plate), light - learn the form",
+       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). NEW: Set the pulley high (adult sets it up). Hold the rope or bar, elbows tucked at your sides, stand tall with a slight forward lean. Push down until arms are straight, squeeze, then let it come back up slowly to about chest height. Elbows stay pinned - only the forearms move. New exercise: light weight to learn the form.",
+       "guide": 35
+      },
+      {
+       "name": "Hammer curl (Bowflex dumbbells)",
+       "sets": 2,
+       "reps": "10-12",
+       "target": "5 lb in each hand",
+       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). NEW: Stand tall, a Bowflex in each hand, palms facing each other (like holding hammers). Elbows pinned at your sides, curl up, squeeze, 2 seconds down. No swinging or leaning back. Adult sets both dials the same.",
+       "guide": 30
+      },
+      {
+       "name": "Dead bug (core)",
+       "sets": 2,
+       "reps": "12/side",
+       "target": "Dead bug, 3-sec reach",
+       "cue": "2-SET WEEK: regular Week 7 weights, 2 clean sets on every exercise (crisp form). Low back pressed into the floor. Slowly reach opposite arm and leg out, breathe out, return, switch.",
+       "guide": 16
       }
      ],
      "challenge": {
-      "name": "FUN CHALLENGE: Superman hold: 3 x 10 sec",
+      "name": "FUN CHALLENGE: Dip-handle support hold: 3 x 5-10 sec (arms straight, shoulders down)",
       "sets": 1,
       "reps": "Do it / beat it",
       "target": "Bodyweight",
       "cue": "Just for fun - earns a sticker/checkmark. Good form beats speed.",
-      "guide": 20
+      "guide": 18
      },
      "note": null,
      "dayIndex": 3
@@ -2462,80 +2476,7 @@
     {
      "num": 25,
      "day": "Mon",
-     "type": "Lower",
-     "exercises": [
-      {
-       "name": "Squat",
-       "sets": 2,
-       "reps": "15",
-       "target": "20 lb total (10 lb Bowflex in each hand), box squat to bench. If any set feels HARD or form slips, go back to the last weight.",
-       "cue": "Feet shoulder width, chest up, knees follow toes, sit back and down to the bench, stand tall. 10 lb Bowflex in each hand (adult sets both dials). The bench is still there as a target. The weight sticks only with clean form and all reps; if form is sloppy, drop back for that exercise.",
-       "guide": 2
-      },
-      {
-       "name": "Reverse lunge",
-       "sets": 2,
-       "reps": "10/leg",
-       "target": "Two Bowflex 5 lb (one in each hand) ONLY if both legs stay steady; otherwise bodyweight",
-       "cue": "Step back, back knee lowers gently toward floor, front knee over the middle of the foot, push up through front heel. Hold 5 lb in each hand only if both legs stay steady; if he wobbles, go back to bodyweight (TRX or rack for balance is OK). The weight sticks only with clean form and all reps; if form is sloppy, drop back for that exercise.",
-       "guide": 3
-      },
-      {
-       "name": "Hip hinge / RDL (form practice)",
-       "sets": 3,
-       "reps": "15",
-       "target": "One Bowflex 15 lb held at the chest, flat back. If any set feels HARD or form slips, go back to the last weight.",
-       "cue": "Flat back, soft knees, push hips BACK, hold the dumbbell at the chest. Slow and smooth. The weight sticks only with clean form and all reps; if form is sloppy, drop back for that exercise.",
-       "guide": 5
-      },
-      {
-       "name": "Step-up (low step)",
-       "sets": 2,
-       "reps": "12/leg",
-       "target": "Low step, 3-sec lower",
-       "cue": "Whole foot on the step, push through that heel to stand tall, lower slowly with control (no jumping off). Do all reps on one leg, then switch. Hold the rack for balance.",
-       "guide": 6
-      },
-      {
-       "name": "Calf raises",
-       "sets": 3,
-       "reps": "15",
-       "target": "On plate edge, 3-sec lower",
-       "cue": "Rise high onto toes, pause, lower slowly. Hold the rack for balance.",
-       "guide": 7
-      },
-      {
-       "name": "Plank + side planks",
-       "sets": 2,
-       "reps": "20-25s + 15s/side",
-       "target": "Front, then each side",
-       "cue": "Straight line head to heels, squeeze glutes and belly, breathe. Stop the hold when hips sag.",
-       "guide": 8
-      },
-      {
-       "name": "Leg extension (bench attachment)",
-       "sets": 2,
-       "reps": "15",
-       "target": "Two 5 lb plates (10 lb). If a set feels HARD, form slips or knees feel funny, go back to one 5 lb plate",
-       "cue": "Adult supervises and sets it up. Sit tall, back against the pad, roller pad on the lower shins, toes pointed up. Lift slowly for 2 seconds, squeeze, lower for 3 seconds. No kicking or swinging. Stop if your knees hurt and tell a grown-up.",
-       "guide": 9
-      }
-     ],
-     "challenge": {
-      "name": "FUN CHALLENGE: Crab walk: 2 trips of 20 ft",
-      "sets": 1,
-      "reps": "Do it / beat it",
-      "target": "Bodyweight",
-      "cue": "Just for fun - earns a sticker/checkmark. Good form beats speed.",
-      "guide": 20
-     },
-     "note": null,
-     "dayIndex": 1
-    },
-    {
-     "num": 26,
-     "day": "Wed",
-     "type": "Upper",
+     "type": "Chest & Back",
      "exercises": [
       {
        "name": "Push-ups (incline -> floor)",
@@ -2544,6 +2485,14 @@
        "target": "Rack bar 1 hole BELOW hip height",
        "cue": "Body straight like a plank, chest to the bar/bench, elbows at a 45-degree angle. Go lower only after all sets feel EASY with good form. Finish with 3 slow floor push-ups (3 seconds down, use knees to come up if needed).",
        "guide": 10
+      },
+      {
+       "name": "Dumbbell floor press (Bowflex)",
+       "sets": 2,
+       "reps": "10-12",
+       "target": "5 lb each hand (Bowflex), lying on the floor",
+       "cue": "NEW: Lie on your back on the floor, knees bent, feet flat. A Bowflex in each hand (adult sets both dials the same), start at the chest, elbows about 45 degrees from the body. Press up until arms are straight over the chest, lower slowly until the upper arms lightly touch the floor (the floor stops the elbows - that's why it's safe). Wrists straight, no bouncing. Stay at this weight until two sessions in a row feel EASY with clean form and every rep; if form slips or it feels HARD, go back to the last weight.",
+       "guide": 31
       },
       {
        "name": "One-arm row (Bowflex dumbbell)",
@@ -2562,6 +2511,14 @@
        "guide": 12
       },
       {
+       "name": "Seated low cable row (Mikolo F4 low pulley)",
+       "sets": 2,
+       "reps": "12-15",
+       "target": "10 lb (two 5 lb plates), light - learn the form",
+       "cue": "NEW: Sit tall facing the low pulley, feet on the foot plate or flat on the floor, knees slightly bent. Grab the handle with arms long, sit up straight, pull the handle to your belly button by driving the elbows back, squeeze the shoulder blades, return slowly for 3 seconds. Don't lean way back or rock. Stay at this weight until two sessions in a row feel EASY with clean form and every rep; if form slips or it feels HARD, go back to the last weight.",
+       "guide": 32
+      },
+      {
        "name": "TRX row (body angle)",
        "sets": 3,
        "reps": "12-15",
@@ -2570,53 +2527,29 @@
        "guide": 13
       },
       {
-       "name": "Overhead press (form practice)",
-       "sets": 2,
-       "reps": "12",
-       "target": "EZ curl bar (15 lb)",
-       "cue": "Stand tall, squeeze glutes, ribs down, press straight up, lower slowly to shoulders. Squeeze belly and glutes - don't lean back.",
-       "guide": 14
-      },
-      {
        "name": "Hang: flexed-arm or dead hang",
        "sets": 2,
        "reps": "20-25 sec",
        "target": "Dead hang, or 5-10 sec flexed-arm hang if EASY",
        "cue": "Adult lifts him to the bar or uses a step. Arms long, shoulders 'away from ears'. Let go before grip gives out; step down, don't drop.",
        "guide": 15
-      },
-      {
-       "name": "Dead bug (core)",
-       "sets": 2,
-       "reps": "12/side",
-       "target": "Dead bug, 3-sec reach",
-       "cue": "Low back pressed into the floor. Slowly reach opposite arm and leg out, breathe out, return, switch.",
-       "guide": 16
-      },
-      {
-       "name": "Biceps curl (Bowflex dumbbells)",
-       "sets": 2,
-       "reps": "12-15",
-       "target": "5-7.5 lb in each hand, one step at a time (both dials the same)",
-       "cue": "Stand tall, elbows pinned at your sides, palms up. Curl up, squeeze, then 2 seconds down. No swinging or leaning back. Adult sets BOTH dials on each dumbbell to the same number in the tray. Go up to 7.5 lb in each hand only after both sets feel EASY with clean form for two sessions; if form slips, go back to 5 lb in each hand.",
-       "guide": 17
       }
      ],
      "challenge": {
-      "name": "FUN CHALLENGE: Dip-handle support hold: 3 x 5-10 sec (arms straight, shoulders down)",
+      "name": "FUN CHALLENGE: Inchworm walk: 5 reps",
       "sets": 1,
       "reps": "Do it / beat it",
       "target": "Bodyweight",
       "cue": "Just for fun - earns a sticker/checkmark. Good form beats speed.",
-      "guide": 18
+      "guide": 20
      },
      "note": null,
-     "dayIndex": 2
+     "dayIndex": 1
     },
     {
-     "num": 27,
-     "day": "Fri",
-     "type": "Lower",
+     "num": 26,
+     "day": "Wed",
+     "type": "Legs",
      "exercises": [
       {
        "name": "Squat",
@@ -2659,24 +2592,97 @@
        "guide": 7
       },
       {
-       "name": "Plank + side planks",
-       "sets": 2,
-       "reps": "20-25s + 15s/side",
-       "target": "Front, then each side",
-       "cue": "Straight line head to heels, squeeze glutes and belly, breathe. Stop the hold when hips sag.",
-       "guide": 8
-      },
-      {
        "name": "Leg extension (bench attachment)",
        "sets": 2,
        "reps": "15",
        "target": "Two 5 lb plates (10 lb). If a set feels HARD, form slips or knees feel funny, go back to one 5 lb plate",
        "cue": "Adult supervises and sets it up. Sit tall, back against the pad, roller pad on the lower shins, toes pointed up. Lift slowly for 2 seconds, squeeze, lower for 3 seconds. No kicking or swinging. Stop if your knees hurt and tell a grown-up.",
        "guide": 9
+      },
+      {
+       "name": "Wall sit",
+       "sets": 2,
+       "reps": "20-30 sec",
+       "target": "20-30 sec hold, bodyweight",
+       "cue": "NEW: Back flat against a wall, slide down until knees are bent about 90 degrees (higher is easier), feet flat about a foot in front of the knees. Hold, breathe, stand up by walking the feet in. Stop if the knees hurt. Fun: count out loud or see if you can beat last time. Stay at this weight until two sessions in a row feel EASY with clean form and every rep; if form slips or it feels HARD, go back to the last weight.",
+       "guide": 33
+      },
+      {
+       "name": "Plank + side planks",
+       "sets": 2,
+       "reps": "20-25s + 15s/side",
+       "target": "Front, then each side",
+       "cue": "Straight line head to heels, squeeze glutes and belly, breathe. Stop the hold when hips sag.",
+       "guide": 8
       }
      ],
      "challenge": {
       "name": "FUN CHALLENGE: Animal-walk race vs. Dad (bear or crab): 20 ft",
+      "sets": 1,
+      "reps": "Do it / beat it",
+      "target": "Bodyweight",
+      "cue": "Just for fun - earns a sticker/checkmark. Good form beats speed.",
+      "guide": 20
+     },
+     "note": null,
+     "dayIndex": 2
+    },
+    {
+     "num": 27,
+     "day": "Fri",
+     "type": "Arms & Shoulders",
+     "exercises": [
+      {
+       "name": "Overhead press (form practice)",
+       "sets": 2,
+       "reps": "12",
+       "target": "EZ curl bar (15 lb)",
+       "cue": "Stand tall, squeeze glutes, ribs down, press straight up, lower slowly to shoulders. Squeeze belly and glutes - don't lean back.",
+       "guide": 14
+      },
+      {
+       "name": "Cable face pull (high pulley)",
+       "sets": 2,
+       "reps": "12-15",
+       "target": "5 lb (one 5 lb plate), light - learn the form",
+       "cue": "NEW: Set the pulley high (adult sets it up). Hold the rope with both hands, palms facing each other, step back so the cable is tight. Pull the rope toward your face, hands splitting apart beside your ears, elbows high, squeeze the shoulder blades. Return slowly. Stand tall, no leaning back. Great for shoulders and posture! Stay at this weight until two sessions in a row feel EASY with clean form and every rep; if form slips or it feels HARD, go back to the last weight.",
+       "guide": 34
+      },
+      {
+       "name": "Biceps curl (Bowflex dumbbells)",
+       "sets": 2,
+       "reps": "12-15",
+       "target": "5-7.5 lb in each hand, one step at a time (both dials the same)",
+       "cue": "Stand tall, elbows pinned at your sides, palms up. Curl up, squeeze, then 2 seconds down. No swinging or leaning back. Adult sets BOTH dials on each dumbbell to the same number in the tray. Go up to 7.5 lb in each hand only after both sets feel EASY with clean form for two sessions; if form slips, go back to 5 lb in each hand.",
+       "guide": 17
+      },
+      {
+       "name": "Cable triceps pushdown (high pulley)",
+       "sets": 2,
+       "reps": "12-15",
+       "target": "5 lb (one 5 lb plate), light - learn the form",
+       "cue": "NEW: Set the pulley high (adult sets it up). Hold the rope or bar, elbows tucked at your sides, stand tall with a slight forward lean. Push down until arms are straight, squeeze, then let it come back up slowly to about chest height. Elbows stay pinned - only the forearms move. Stay at this weight until two sessions in a row feel EASY with clean form and every rep; if form slips or it feels HARD, go back to the last weight.",
+       "guide": 35
+      },
+      {
+       "name": "Hammer curl (Bowflex dumbbells)",
+       "sets": 2,
+       "reps": "10-12",
+       "target": "5 lb in each hand",
+       "cue": "NEW: Stand tall, a Bowflex in each hand, palms facing each other (like holding hammers). Elbows pinned at your sides, curl up, squeeze, 2 seconds down. No swinging or leaning back. Adult sets both dials the same. Stay at this weight until two sessions in a row feel EASY with clean form and every rep; if form slips or it feels HARD, go back to the last weight.",
+       "guide": 30
+      },
+      {
+       "name": "Dead bug (core)",
+       "sets": 2,
+       "reps": "12/side",
+       "target": "Dead bug, 3-sec reach",
+       "cue": "Low back pressed into the floor. Slowly reach opposite arm and leg out, breathe out, return, switch.",
+       "guide": 16
+      }
+     ],
+     "challenge": {
+      "name": "FUN CHALLENGE: Plank shoulder taps: 10 each hand",
       "sets": 1,
       "reps": "Do it / beat it",
       "target": "Bodyweight",
@@ -2698,7 +2704,7 @@
     {
      "num": 28,
      "day": "Mon",
-     "type": "Upper",
+     "type": "Chest & Back",
      "exercises": [
       {
        "name": "Push-ups (incline -> floor)",
@@ -2707,6 +2713,14 @@
        "target": "Rack bar 2 holes below hip, or hands on bench",
        "cue": "Body straight like a plank, chest to the bar/bench, elbows at a 45-degree angle. Go lower only after all sets feel EASY with good form. Finish with 3 slow floor push-ups (3 seconds down, use knees to come up if needed).",
        "guide": 10
+      },
+      {
+       "name": "Dumbbell floor press (Bowflex)",
+       "sets": 2,
+       "reps": "10-12",
+       "target": "5 lb each hand (Bowflex), lying on the floor",
+       "cue": "NEW: Lie on your back on the floor, knees bent, feet flat. A Bowflex in each hand (adult sets both dials the same), start at the chest, elbows about 45 degrees from the body. Press up until arms are straight over the chest, lower slowly until the upper arms lightly touch the floor (the floor stops the elbows - that's why it's safe). Wrists straight, no bouncing. Stay at this weight until two sessions in a row feel EASY with clean form and every rep; if form slips or it feels HARD, go back to the last weight.",
+       "guide": 31
       },
       {
        "name": "One-arm row (Bowflex dumbbell)",
@@ -2725,6 +2739,14 @@
        "guide": 12
       },
       {
+       "name": "Seated low cable row (Mikolo F4 low pulley)",
+       "sets": 2,
+       "reps": "12-15",
+       "target": "10 lb (two 5 lb plates), light - learn the form",
+       "cue": "NEW: Sit tall facing the low pulley, feet on the foot plate or flat on the floor, knees slightly bent. Grab the handle with arms long, sit up straight, pull the handle to your belly button by driving the elbows back, squeeze the shoulder blades, return slowly for 3 seconds. Don't lean way back or rock. Stay at this weight until two sessions in a row feel EASY with clean form and every rep; if form slips or it feels HARD, go back to the last weight.",
+       "guide": 32
+      },
+      {
        "name": "TRX row (body angle)",
        "sets": 3,
        "reps": "12-15",
@@ -2733,40 +2755,16 @@
        "guide": 13
       },
       {
-       "name": "Overhead press (form practice)",
-       "sets": 2,
-       "reps": "12",
-       "target": "EZ curl bar (15 lb)",
-       "cue": "Stand tall, squeeze glutes, ribs down, press straight up, lower slowly to shoulders. Squeeze belly and glutes - don't lean back.",
-       "guide": 14
-      },
-      {
        "name": "Hang: flexed-arm or dead hang",
        "sets": 2,
        "reps": "25 sec",
        "target": "Dead hang, or 5-10 sec flexed-arm hang",
        "cue": "Adult lifts him to the bar or uses a step. Arms long, shoulders 'away from ears'. Let go before grip gives out; step down, don't drop.",
        "guide": 15
-      },
-      {
-       "name": "Dead bug (core)",
-       "sets": 2,
-       "reps": "12/side",
-       "target": "Dead bug + bird dog 8/side",
-       "cue": "Low back pressed into the floor. Slowly reach opposite arm and leg out, breathe out, return, switch.",
-       "guide": 16
-      },
-      {
-       "name": "Biceps curl (Bowflex dumbbells)",
-       "sets": 2,
-       "reps": "12-15",
-       "target": "5-7.5 lb in each hand, one step at a time (both dials the same)",
-       "cue": "Stand tall, elbows pinned at your sides, palms up. Curl up, squeeze, then 2 seconds down. No swinging or leaning back. Adult sets BOTH dials on each dumbbell to the same number in the tray. Go up to 7.5 lb in each hand only after both sets feel EASY with clean form for two sessions; if form slips, go back to 5 lb in each hand.",
-       "guide": 17
       }
      ],
      "challenge": {
-      "name": "FUN CHALLENGE: Plank shoulder taps: 10 each hand",
+      "name": "FUN CHALLENGE: Plank high-fives with Dad: 10 each hand",
       "sets": 1,
       "reps": "Do it / beat it",
       "target": "Bodyweight",
@@ -2779,7 +2777,7 @@
     {
      "num": 29,
      "day": "Wed",
-     "type": "Lower",
+     "type": "Legs",
      "exercises": [
       {
        "name": "Squat",
@@ -2822,24 +2820,32 @@
        "guide": 7
       },
       {
-       "name": "Plank + side planks",
-       "sets": 2,
-       "reps": "25s + 15s/side",
-       "target": "Front, then each side",
-       "cue": "Straight line head to heels, squeeze glutes and belly, breathe. Stop the hold when hips sag.",
-       "guide": 8
-      },
-      {
        "name": "Leg extension (bench attachment)",
        "sets": 2,
        "reps": "15",
        "target": "Two 5 lb plates (10 lb). If a set feels HARD, form slips or knees feel funny, go back to one 5 lb plate",
        "cue": "Adult supervises and sets it up. Sit tall, back against the pad, roller pad on the lower shins, toes pointed up. Lift slowly for 2 seconds, squeeze, lower for 3 seconds. No kicking or swinging. Stop if your knees hurt and tell a grown-up.",
        "guide": 9
+      },
+      {
+       "name": "Wall sit",
+       "sets": 2,
+       "reps": "20-30 sec",
+       "target": "20-30 sec hold, bodyweight",
+       "cue": "NEW: Back flat against a wall, slide down until knees are bent about 90 degrees (higher is easier), feet flat about a foot in front of the knees. Hold, breathe, stand up by walking the feet in. Stop if the knees hurt. Fun: count out loud or see if you can beat last time. Stay at this weight until two sessions in a row feel EASY with clean form and every rep; if form slips or it feels HARD, go back to the last weight.",
+       "guide": 33
+      },
+      {
+       "name": "Plank + side planks",
+       "sets": 2,
+       "reps": "25s + 15s/side",
+       "target": "Front, then each side",
+       "cue": "Straight line head to heels, squeeze glutes and belly, breathe. Stop the hold when hips sag.",
+       "guide": 8
       }
      ],
      "challenge": {
-      "name": "FUN CHALLENGE: Bear crawl: 2 trips of 20 ft",
+      "name": "FUN CHALLENGE: Single-leg balance: 30 sec each leg (then try eyes closed)",
       "sets": 1,
       "reps": "Do it / beat it",
       "target": "Bodyweight",
@@ -2852,40 +2858,8 @@
     {
      "num": 30,
      "day": "Fri",
-     "type": "Upper",
+     "type": "Arms & Shoulders",
      "exercises": [
-      {
-       "name": "Push-ups (incline -> floor)",
-       "sets": 3,
-       "reps": "8",
-       "target": "Rack bar 2 holes below hip, or hands on bench",
-       "cue": "Body straight like a plank, chest to the bar/bench, elbows at a 45-degree angle. Go lower only after all sets feel EASY with good form. Finish with 3 slow floor push-ups (3 seconds down, use knees to come up if needed).",
-       "guide": 10
-      },
-      {
-       "name": "One-arm row (Bowflex dumbbell)",
-       "sets": 2,
-       "reps": "12/arm",
-       "target": "Bowflex 15 lb (hold here - no automatic increases)",
-       "cue": "One hand and knee on the bench, flat back. Pull the dumbbell to the hip, squeeze, lower slowly. Adult sets the Bowflex dials (both ends the same) in the tray.",
-       "guide": 11
-      },
-      {
-       "name": "Lat pulldown (light)",
-       "sets": 3,
-       "reps": "12-15",
-       "target": "Same as last week",
-       "cue": "Pull bar to upper chest, elbows down, no leaning back or yanking, slow up.",
-       "guide": 12
-      },
-      {
-       "name": "TRX row (body angle)",
-       "sets": 3,
-       "reps": "12-15",
-       "target": "Same, or 1 small step in if EASY",
-       "cue": "Hold the handles, lean back with a straight body (plank), pull chest to hands, squeeze shoulder blades, 2 sec back. More upright = easier; feet closer to the anchor = harder.",
-       "guide": 13
-      },
       {
        "name": "Overhead press (form practice)",
        "sets": 2,
@@ -2895,20 +2869,12 @@
        "guide": 14
       },
       {
-       "name": "Hang: flexed-arm or dead hang",
+       "name": "Cable face pull (high pulley)",
        "sets": 2,
-       "reps": "25 sec",
-       "target": "Dead hang, or 5-10 sec flexed-arm hang",
-       "cue": "Adult lifts him to the bar or uses a step. Arms long, shoulders 'away from ears'. Let go before grip gives out; step down, don't drop.",
-       "guide": 15
-      },
-      {
-       "name": "Dead bug (core)",
-       "sets": 2,
-       "reps": "12/side",
-       "target": "Dead bug + bird dog 8/side",
-       "cue": "Low back pressed into the floor. Slowly reach opposite arm and leg out, breathe out, return, switch.",
-       "guide": 16
+       "reps": "12-15",
+       "target": "5 lb (one 5 lb plate), light - learn the form",
+       "cue": "NEW: Set the pulley high (adult sets it up). Hold the rope with both hands, palms facing each other, step back so the cable is tight. Pull the rope toward your face, hands splitting apart beside your ears, elbows high, squeeze the shoulder blades. Return slowly. Stand tall, no leaning back. Great for shoulders and posture! Stay at this weight until two sessions in a row feel EASY with clean form and every rep; if form slips or it feels HARD, go back to the last weight.",
+       "guide": 34
       },
       {
        "name": "Biceps curl (Bowflex dumbbells)",
@@ -2917,15 +2883,39 @@
        "target": "5-7.5 lb in each hand, one step at a time (both dials the same)",
        "cue": "Stand tall, elbows pinned at your sides, palms up. Curl up, squeeze, then 2 seconds down. No swinging or leaning back. Adult sets BOTH dials on each dumbbell to the same number in the tray. Go up to 7.5 lb in each hand only after both sets feel EASY with clean form for two sessions; if form slips, go back to 5 lb in each hand.",
        "guide": 17
+      },
+      {
+       "name": "Cable triceps pushdown (high pulley)",
+       "sets": 2,
+       "reps": "12-15",
+       "target": "5 lb (one 5 lb plate), light - learn the form",
+       "cue": "NEW: Set the pulley high (adult sets it up). Hold the rope or bar, elbows tucked at your sides, stand tall with a slight forward lean. Push down until arms are straight, squeeze, then let it come back up slowly to about chest height. Elbows stay pinned - only the forearms move. Stay at this weight until two sessions in a row feel EASY with clean form and every rep; if form slips or it feels HARD, go back to the last weight.",
+       "guide": 35
+      },
+      {
+       "name": "Hammer curl (Bowflex dumbbells)",
+       "sets": 2,
+       "reps": "10-12",
+       "target": "5 lb in each hand",
+       "cue": "NEW: Stand tall, a Bowflex in each hand, palms facing each other (like holding hammers). Elbows pinned at your sides, curl up, squeeze, 2 seconds down. No swinging or leaning back. Adult sets both dials the same. Stay at this weight until two sessions in a row feel EASY with clean form and every rep; if form slips or it feels HARD, go back to the last weight.",
+       "guide": 30
+      },
+      {
+       "name": "Dead bug (core)",
+       "sets": 2,
+       "reps": "12/side",
+       "target": "Dead bug + bird dog 8/side",
+       "cue": "Low back pressed into the floor. Slowly reach opposite arm and leg out, breathe out, return, switch.",
+       "guide": 16
       }
      ],
      "challenge": {
-      "name": "FUN CHALLENGE: Superman hold: 3 x 10 sec",
+      "name": "FUN CHALLENGE: Dip-handle support hold: 3 x 5-10 sec (arms straight, shoulders down)",
       "sets": 1,
       "reps": "Do it / beat it",
       "target": "Bodyweight",
       "cue": "Just for fun - earns a sticker/checkmark. Good form beats speed.",
-      "guide": 20
+      "guide": 18
      },
      "note": null,
      "dayIndex": 3
